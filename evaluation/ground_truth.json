@@ -1,0 +1,142 @@
+{
+  "Which non-production VMs run during nights and weekends with low utilization, and how can they be scheduled to reduce costs without impacting SLAs?": {
+    "key_points": [
+      "non-production vms",
+      "nights and weekends",
+      "low utilization",
+      "automated scheduling",
+      "shutdown or start-stop",
+      "sla safety",
+      "production excluded"
+    ]
+  },
+
+  "What are the top cost-saving opportunities across dev, QA, and staging environments, and which should be prioritized first?": {
+    "key_points": [
+      "dev qa staging environments",
+      "cost-saving opportunities",
+      "prioritization",
+      "idle or underutilized vms",
+      "quick wins",
+      "non-production focus"
+    ]
+  },
+
+  "Which non-production VMs are consistently underutilized but still incurring high costs, and should they be shut down or right-sized?": {
+    "key_points": [
+      "underutilized vms",
+      "high cost",
+      "non-production",
+      "shutdown",
+      "right-sizing",
+      "cost efficiency"
+    ]
+  },
+
+  "What automated shutdown strategy would you recommend for non-production workloads based on historical usage patterns?": {
+    "key_points": [
+      "automated shutdown strategy",
+      "historical usage patterns",
+      "non-production workloads",
+      "time-based scheduling",
+      "nights weekends",
+      "risk-aware automation"
+    ]
+  },
+
+  "Which environments contribute the most to total cloud spend, and what factors are driving these costs?": {
+    "key_points": [
+      "environment-level spend",
+      "highest cost contributors",
+      "drivers of cost",
+      "always-on resources",
+      "inefficient usage",
+      "environment comparison"
+    ]
+  },
+
+  "Are there any dev or QA VMs that appear idle during business hours, and why might they still be running?": {
+    "key_points": [
+      "dev or qa vms",
+      "idle during business hours",
+      "underutilization",
+      "always-on configuration",
+      "lack of scheduling",
+      "operational habits"
+    ]
+  },
+
+  "If automated scheduling is implemented for non-production VMs, what cost savings can be expected and what operational risks should be monitored?": {
+    "key_points": [
+      "automated scheduling",
+      "expected cost savings",
+      "non-production vms",
+      "operational risks",
+      "restart reliability",
+      "sla monitoring"
+    ]
+  },
+
+  "Which non-production workloads should be excluded from automation due to latency sensitivity or SLA risk?": {
+    "key_points": [
+      "exclude workloads",
+      "non-production",
+      "latency sensitivity",
+      "sla risk",
+      "critical testing",
+      "manual control"
+    ]
+  },
+
+  "How does VM utilization differ between business hours and off-hours, and what optimization actions does this enable?": {
+    "key_points": [
+      "business hours vs off-hours",
+      "utilization difference",
+      "idle periods",
+      "optimization actions",
+      "shutdown or scheduling",
+      "cost reduction"
+    ]
+  },
+
+  "What is the potential impact of shutting down underutilized non-production VMs on overall cloud cost efficiency?": {
+    "key_points": [
+      "shutdown impact",
+      "underutilized vms",
+      "non-production",
+      "cloud cost efficiency",
+      "reduced waste",
+      "optimized spend"
+    ]
+  },
+
+  "Which non-production VMs can be safely shut down during nights and weekends?": {
+    "key_points": [
+      "non-production vms",
+      "safe shutdown",
+      "nights and weekends",
+      "low utilization",
+      "sla safe"
+    ]
+  },
+
+  "What are the biggest cost-saving opportunities in dev and QA?": {
+    "key_points": [
+      "dev and qa",
+      "biggest cost-saving opportunities",
+      "idle resources",
+      "shutdown or scheduling",
+      "non-production focus"
+    ]
+  },
+
+  "What cost savings can be achieved through auto-scheduling?": {
+    "key_points": [
+      "auto-scheduling",
+      "cost savings",
+      "non-production workloads",
+      "off-hours optimization",
+      "reduced idle time"
+    ]
+  }
+}

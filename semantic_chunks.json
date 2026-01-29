@@ -1,0 +1,3738 @@
+[
+  {
+    "vm_id": "vm_0",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_0 (dev) shows SLA latency risk. Avg CPU 48.8%, Avg memory 50.6%, Total cost $13.06, Latency 336.5 ms."
+  },
+  {
+    "vm_id": "vm_0",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_0 (prod) shows SLA latency risk. Avg CPU 46.9%, Avg memory 58.2%, Total cost $7.53, Latency 385.5 ms."
+  },
+  {
+    "vm_id": "vm_0",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_0 (qa) shows SLA latency risk. Avg CPU 70.7%, Avg memory 51.4%, Total cost $3.29, Latency 620.6 ms."
+  },
+  {
+    "vm_id": "vm_0",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_0 (staging) shows SLA latency risk. Avg CPU 66.5%, Avg memory 48.4%, Total cost $6.93, Latency 457.2 ms."
+  },
+  {
+    "vm_id": "vm_1",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_1 (dev) shows SLA latency risk. Avg CPU 64.4%, Avg memory 49.6%, Total cost $18.90, Latency 405.3 ms."
+  },
+  {
+    "vm_id": "vm_1",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_1 (prod) shows SLA latency risk. Avg CPU 47.3%, Avg memory 55.8%, Total cost $6.32, Latency 342.8 ms."
+  },
+  {
+    "vm_id": "vm_1",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_1 (qa) shows normal usage. Avg CPU 53.5%, Avg memory 47.6%, Total cost $2.36, Latency 225.7 ms."
+  },
+  {
+    "vm_id": "vm_1",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_1 (staging) shows SLA latency risk. Avg CPU 25.7%, Avg memory 61.3%, Total cost $7.13, Latency 369.1 ms."
+  },
+  {
+    "vm_id": "vm_10",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_10 (dev) shows SLA latency risk. Avg CPU 49.1%, Avg memory 44.9%, Total cost $9.73, Latency 510.7 ms."
+  },
+  {
+    "vm_id": "vm_10",
+    "environment": "prod",
+    "signals": [
+      "low memory usage",
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_10 (prod) shows low memory usage, SLA latency risk. Avg CPU 71.1%, Avg memory 27.7%, Total cost $0.21, Latency 458.7 ms."
+  },
+  {
+    "vm_id": "vm_10",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_10 (qa) shows SLA latency risk. Avg CPU 36.7%, Avg memory 56.8%, Total cost $9.10, Latency 310.0 ms."
+  },
+  {
+    "vm_id": "vm_10",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_10 (staging) shows SLA latency risk. Avg CPU 51.2%, Avg memory 53.1%, Total cost $6.03, Latency 335.0 ms."
+  },
+  {
+    "vm_id": "vm_100",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_100 (dev) shows SLA latency risk. Avg CPU 25.6%, Avg memory 66.8%, Total cost $7.21, Latency 488.6 ms."
+  },
+  {
+    "vm_id": "vm_100",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_100 (prod) shows SLA latency risk. Avg CPU 44.2%, Avg memory 56.9%, Total cost $12.57, Latency 380.2 ms."
+  },
+  {
+    "vm_id": "vm_100",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_100 (qa) shows SLA latency risk. Avg CPU 57.9%, Avg memory 46.1%, Total cost $7.14, Latency 420.8 ms."
+  },
+  {
+    "vm_id": "vm_100",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_100 (staging) shows SLA latency risk. Avg CPU 32.1%, Avg memory 33.9%, Total cost $6.97, Latency 540.4 ms."
+  },
+  {
+    "vm_id": "vm_101",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_101 (dev) shows SLA latency risk. Avg CPU 48.0%, Avg memory 40.9%, Total cost $11.76, Latency 361.0 ms."
+  },
+  {
+    "vm_id": "vm_101",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_101 (prod) shows SLA latency risk. Avg CPU 58.9%, Avg memory 49.2%, Total cost $10.44, Latency 303.3 ms."
+  },
+  {
+    "vm_id": "vm_101",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_101 (qa) shows SLA latency risk. Avg CPU 53.4%, Avg memory 40.5%, Total cost $7.05, Latency 384.1 ms."
+  },
+  {
+    "vm_id": "vm_101",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_101 (staging) shows SLA latency risk. Avg CPU 45.1%, Avg memory 50.0%, Total cost $1.71, Latency 575.0 ms."
+  },
+  {
+    "vm_id": "vm_102",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_102 (dev) shows SLA latency risk. Avg CPU 60.6%, Avg memory 51.3%, Total cost $9.42, Latency 485.6 ms."
+  },
+  {
+    "vm_id": "vm_102",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_102 (prod) shows SLA latency risk. Avg CPU 45.3%, Avg memory 71.0%, Total cost $6.36, Latency 326.3 ms."
+  },
+  {
+    "vm_id": "vm_102",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_102 (qa) shows SLA latency risk. Avg CPU 44.3%, Avg memory 50.7%, Total cost $5.92, Latency 380.9 ms."
+  },
+  {
+    "vm_id": "vm_102",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_102 (staging) shows SLA latency risk. Avg CPU 54.3%, Avg memory 47.2%, Total cost $11.51, Latency 472.1 ms."
+  },
+  {
+    "vm_id": "vm_103",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_103 (dev) shows SLA latency risk. Avg CPU 66.9%, Avg memory 59.3%, Total cost $10.25, Latency 405.7 ms."
+  },
+  {
+    "vm_id": "vm_103",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_103 (prod) shows SLA latency risk. Avg CPU 41.1%, Avg memory 34.6%, Total cost $6.57, Latency 441.4 ms."
+  },
+  {
+    "vm_id": "vm_103",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_103 (qa) shows SLA latency risk. Avg CPU 35.2%, Avg memory 54.9%, Total cost $15.18, Latency 340.1 ms."
+  },
+  {
+    "vm_id": "vm_103",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_103 (staging) shows SLA latency risk. Avg CPU 31.2%, Avg memory 66.5%, Total cost $1.28, Latency 759.3 ms."
+  },
+  {
+    "vm_id": "vm_104",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_104 (dev) shows SLA latency risk. Avg CPU 39.6%, Avg memory 50.0%, Total cost $5.31, Latency 401.8 ms."
+  },
+  {
+    "vm_id": "vm_104",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_104 (prod) shows SLA latency risk. Avg CPU 40.7%, Avg memory 61.6%, Total cost $6.42, Latency 461.1 ms."
+  },
+  {
+    "vm_id": "vm_104",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_104 (qa) shows SLA latency risk. Avg CPU 47.7%, Avg memory 34.8%, Total cost $13.22, Latency 374.8 ms."
+  },
+  {
+    "vm_id": "vm_104",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_104 (staging) shows SLA latency risk. Avg CPU 60.7%, Avg memory 64.3%, Total cost $7.49, Latency 369.5 ms."
+  },
+  {
+    "vm_id": "vm_105",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_105 (dev) shows SLA latency risk. Avg CPU 37.7%, Avg memory 56.8%, Total cost $8.82, Latency 346.1 ms."
+  },
+  {
+    "vm_id": "vm_105",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_105 (prod) shows SLA latency risk. Avg CPU 49.1%, Avg memory 46.6%, Total cost $14.83, Latency 350.0 ms."
+  },
+  {
+    "vm_id": "vm_105",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_105 (qa) shows SLA latency risk. Avg CPU 60.6%, Avg memory 49.5%, Total cost $4.33, Latency 412.8 ms."
+  },
+  {
+    "vm_id": "vm_105",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_105 (staging) shows SLA latency risk. Avg CPU 50.5%, Avg memory 64.2%, Total cost $4.35, Latency 369.5 ms."
+  },
+  {
+    "vm_id": "vm_106",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_106 (dev) shows SLA latency risk. Avg CPU 43.2%, Avg memory 41.7%, Total cost $11.53, Latency 348.4 ms."
+  },
+  {
+    "vm_id": "vm_106",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_106 (prod) shows SLA latency risk. Avg CPU 43.8%, Avg memory 64.3%, Total cost $6.62, Latency 465.1 ms."
+  },
+  {
+    "vm_id": "vm_106",
+    "environment": "qa",
+    "signals": [
+      "low memory usage",
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_106 (qa) shows low memory usage, SLA latency risk. Avg CPU 57.7%, Avg memory 28.9%, Total cost $5.69, Latency 398.5 ms."
+  },
+  {
+    "vm_id": "vm_106",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_106 (staging) shows SLA latency risk. Avg CPU 41.2%, Avg memory 56.1%, Total cost $7.50, Latency 436.3 ms."
+  },
+  {
+    "vm_id": "vm_107",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_107 (dev) shows SLA latency risk. Avg CPU 64.8%, Avg memory 56.4%, Total cost $6.51, Latency 396.1 ms."
+  },
+  {
+    "vm_id": "vm_107",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_107 (prod) shows SLA latency risk. Avg CPU 45.7%, Avg memory 49.1%, Total cost $9.91, Latency 419.9 ms."
+  },
+  {
+    "vm_id": "vm_107",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_107 (qa) shows SLA latency risk. Avg CPU 55.5%, Avg memory 48.0%, Total cost $8.53, Latency 374.9 ms."
+  },
+  {
+    "vm_id": "vm_107",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_107 (staging) shows SLA latency risk. Avg CPU 48.9%, Avg memory 41.3%, Total cost $10.03, Latency 337.4 ms."
+  },
+  {
+    "vm_id": "vm_108",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_108 (dev) shows SLA latency risk. Avg CPU 62.7%, Avg memory 56.0%, Total cost $19.00, Latency 398.4 ms."
+  },
+  {
+    "vm_id": "vm_108",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_108 (prod) shows normal usage. Avg CPU 39.0%, Avg memory 39.6%, Total cost $7.82, Latency 234.7 ms."
+  },
+  {
+    "vm_id": "vm_108",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_108 (qa) shows SLA latency risk. Avg CPU 53.5%, Avg memory 57.2%, Total cost $4.24, Latency 386.3 ms."
+  },
+  {
+    "vm_id": "vm_108",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_108 (staging) shows SLA latency risk. Avg CPU 55.8%, Avg memory 62.8%, Total cost $3.80, Latency 609.0 ms."
+  },
+  {
+    "vm_id": "vm_109",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_109 (dev) shows SLA latency risk. Avg CPU 54.6%, Avg memory 62.6%, Total cost $6.64, Latency 449.0 ms."
+  },
+  {
+    "vm_id": "vm_109",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_109 (prod) shows SLA latency risk. Avg CPU 54.7%, Avg memory 52.8%, Total cost $10.10, Latency 529.2 ms."
+  },
+  {
+    "vm_id": "vm_109",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_109 (qa) shows SLA latency risk. Avg CPU 31.5%, Avg memory 46.8%, Total cost $7.37, Latency 444.8 ms."
+  },
+  {
+    "vm_id": "vm_109",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_109 (staging) shows SLA latency risk. Avg CPU 56.7%, Avg memory 39.8%, Total cost $11.51, Latency 372.4 ms."
+  },
+  {
+    "vm_id": "vm_11",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_11 (dev) shows SLA latency risk. Avg CPU 54.3%, Avg memory 48.2%, Total cost $8.72, Latency 373.9 ms."
+  },
+  {
+    "vm_id": "vm_11",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_11 (prod) shows normal usage. Avg CPU 48.5%, Avg memory 53.5%, Total cost $4.40, Latency 289.3 ms."
+  },
+  {
+    "vm_id": "vm_11",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_11 (qa) shows SLA latency risk. Avg CPU 48.2%, Avg memory 38.2%, Total cost $6.09, Latency 377.3 ms."
+  },
+  {
+    "vm_id": "vm_11",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_11 (staging) shows SLA latency risk. Avg CPU 42.8%, Avg memory 47.7%, Total cost $10.52, Latency 536.3 ms."
+  },
+  {
+    "vm_id": "vm_110",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_110 (dev) shows SLA latency risk. Avg CPU 39.0%, Avg memory 45.7%, Total cost $18.71, Latency 430.3 ms."
+  },
+  {
+    "vm_id": "vm_110",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_110 (prod) shows normal usage. Avg CPU 56.5%, Avg memory 66.9%, Total cost $3.85, Latency 270.3 ms."
+  },
+  {
+    "vm_id": "vm_110",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_110 (qa) shows SLA latency risk. Avg CPU 34.5%, Avg memory 37.5%, Total cost $4.41, Latency 414.1 ms."
+  },
+  {
+    "vm_id": "vm_110",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_110 (staging) shows normal usage. Avg CPU 34.5%, Avg memory 52.1%, Total cost $4.96, Latency 214.2 ms."
+  },
+  {
+    "vm_id": "vm_111",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_111 (dev) shows SLA latency risk. Avg CPU 43.0%, Avg memory 52.3%, Total cost $6.42, Latency 348.3 ms."
+  },
+  {
+    "vm_id": "vm_111",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_111 (prod) shows normal usage. Avg CPU 64.5%, Avg memory 43.4%, Total cost $8.46, Latency 223.5 ms."
+  },
+  {
+    "vm_id": "vm_111",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_111 (qa) shows SLA latency risk. Avg CPU 59.2%, Avg memory 36.9%, Total cost $6.93, Latency 358.2 ms."
+  },
+  {
+    "vm_id": "vm_111",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_111 (staging) shows SLA latency risk. Avg CPU 55.5%, Avg memory 54.1%, Total cost $6.73, Latency 391.7 ms."
+  },
+  {
+    "vm_id": "vm_112",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_112 (dev) shows SLA latency risk. Avg CPU 54.1%, Avg memory 52.8%, Total cost $12.96, Latency 505.1 ms."
+  },
+  {
+    "vm_id": "vm_112",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_112 (prod) shows SLA latency risk. Avg CPU 54.6%, Avg memory 39.7%, Total cost $6.96, Latency 461.1 ms."
+  },
+  {
+    "vm_id": "vm_112",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_112 (qa) shows SLA latency risk. Avg CPU 47.0%, Avg memory 66.4%, Total cost $9.49, Latency 387.3 ms."
+  },
+  {
+    "vm_id": "vm_112",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_112 (staging) shows SLA latency risk. Avg CPU 86.8%, Avg memory 59.8%, Total cost $2.86, Latency 417.5 ms."
+  },
+  {
+    "vm_id": "vm_113",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_113 (dev) shows SLA latency risk. Avg CPU 51.6%, Avg memory 51.3%, Total cost $12.07, Latency 417.6 ms."
+  },
+  {
+    "vm_id": "vm_113",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_113 (prod) shows SLA latency risk. Avg CPU 51.8%, Avg memory 38.8%, Total cost $8.89, Latency 410.0 ms."
+  },
+  {
+    "vm_id": "vm_113",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_113 (qa) shows SLA latency risk. Avg CPU 48.7%, Avg memory 44.9%, Total cost $7.75, Latency 450.8 ms."
+  },
+  {
+    "vm_id": "vm_113",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_113 (staging) shows normal usage. Avg CPU 66.4%, Avg memory 42.1%, Total cost $5.63, Latency 296.0 ms."
+  },
+  {
+    "vm_id": "vm_114",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_114 (dev) shows SLA latency risk. Avg CPU 42.7%, Avg memory 55.9%, Total cost $9.45, Latency 314.6 ms."
+  },
+  {
+    "vm_id": "vm_114",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_114 (prod) shows SLA latency risk. Avg CPU 63.9%, Avg memory 51.1%, Total cost $6.36, Latency 460.1 ms."
+  },
+  {
+    "vm_id": "vm_114",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_114 (qa) shows SLA latency risk. Avg CPU 53.0%, Avg memory 54.3%, Total cost $7.08, Latency 591.5 ms."
+  },
+  {
+    "vm_id": "vm_114",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_114 (staging) shows SLA latency risk. Avg CPU 27.2%, Avg memory 50.3%, Total cost $10.38, Latency 369.0 ms."
+  },
+  {
+    "vm_id": "vm_115",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_115 (dev) shows SLA latency risk. Avg CPU 44.2%, Avg memory 50.0%, Total cost $10.23, Latency 394.8 ms."
+  },
+  {
+    "vm_id": "vm_115",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_115 (prod) shows SLA latency risk. Avg CPU 59.6%, Avg memory 54.7%, Total cost $8.28, Latency 300.9 ms."
+  },
+  {
+    "vm_id": "vm_115",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_115 (qa) shows SLA latency risk. Avg CPU 52.7%, Avg memory 41.2%, Total cost $7.73, Latency 366.2 ms."
+  },
+  {
+    "vm_id": "vm_115",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_115 (staging) shows SLA latency risk. Avg CPU 30.3%, Avg memory 42.6%, Total cost $9.53, Latency 588.0 ms."
+  },
+  {
+    "vm_id": "vm_116",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_116 (dev) shows SLA latency risk. Avg CPU 45.3%, Avg memory 62.5%, Total cost $13.17, Latency 415.8 ms."
+  },
+  {
+    "vm_id": "vm_116",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_116 (prod) shows SLA latency risk. Avg CPU 49.3%, Avg memory 51.9%, Total cost $7.24, Latency 348.6 ms."
+  },
+  {
+    "vm_id": "vm_116",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_116 (qa) shows SLA latency risk. Avg CPU 69.4%, Avg memory 58.6%, Total cost $7.86, Latency 496.5 ms."
+  },
+  {
+    "vm_id": "vm_116",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_116 (staging) shows SLA latency risk. Avg CPU 32.5%, Avg memory 35.9%, Total cost $2.73, Latency 488.8 ms."
+  },
+  {
+    "vm_id": "vm_117",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_117 (dev) shows SLA latency risk. Avg CPU 62.1%, Avg memory 45.1%, Total cost $13.71, Latency 413.4 ms."
+  },
+  {
+    "vm_id": "vm_117",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_117 (prod) shows SLA latency risk. Avg CPU 28.8%, Avg memory 60.0%, Total cost $2.18, Latency 523.0 ms."
+  },
+  {
+    "vm_id": "vm_117",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_117 (qa) shows SLA latency risk. Avg CPU 51.7%, Avg memory 50.0%, Total cost $6.07, Latency 474.9 ms."
+  },
+  {
+    "vm_id": "vm_117",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_117 (staging) shows normal usage. Avg CPU 48.6%, Avg memory 45.8%, Total cost $3.77, Latency 193.5 ms."
+  },
+  {
+    "vm_id": "vm_118",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_118 (dev) shows SLA latency risk. Avg CPU 50.4%, Avg memory 50.9%, Total cost $10.44, Latency 323.3 ms."
+  },
+  {
+    "vm_id": "vm_118",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_118 (prod) shows SLA latency risk. Avg CPU 50.1%, Avg memory 55.8%, Total cost $6.63, Latency 510.5 ms."
+  },
+  {
+    "vm_id": "vm_118",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_118 (qa) shows SLA latency risk. Avg CPU 63.9%, Avg memory 62.7%, Total cost $3.11, Latency 647.6 ms."
+  },
+  {
+    "vm_id": "vm_118",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_118 (staging) shows SLA latency risk. Avg CPU 49.2%, Avg memory 56.1%, Total cost $8.26, Latency 646.9 ms."
+  },
+  {
+    "vm_id": "vm_119",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_119 (dev) shows SLA latency risk. Avg CPU 55.5%, Avg memory 50.1%, Total cost $9.73, Latency 407.1 ms."
+  },
+  {
+    "vm_id": "vm_119",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_119 (prod) shows SLA latency risk. Avg CPU 46.2%, Avg memory 70.4%, Total cost $3.28, Latency 371.7 ms."
+  },
+  {
+    "vm_id": "vm_119",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_119 (qa) shows SLA latency risk. Avg CPU 41.3%, Avg memory 48.6%, Total cost $7.31, Latency 427.4 ms."
+  },
+  {
+    "vm_id": "vm_119",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_119 (staging) shows SLA latency risk. Avg CPU 41.4%, Avg memory 53.3%, Total cost $8.81, Latency 458.8 ms."
+  },
+  {
+    "vm_id": "vm_12",
+    "environment": "dev",
+    "signals": [],
+    "summary": "VM vm_12 (dev) shows normal usage. Avg CPU 42.9%, Avg memory 41.7%, Total cost $12.53, Latency 282.5 ms."
+  },
+  {
+    "vm_id": "vm_12",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_12 (prod) shows SLA latency risk. Avg CPU 50.0%, Avg memory 38.1%, Total cost $3.94, Latency 360.3 ms."
+  },
+  {
+    "vm_id": "vm_12",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_12 (qa) shows SLA latency risk. Avg CPU 55.6%, Avg memory 36.2%, Total cost $3.24, Latency 468.1 ms."
+  },
+  {
+    "vm_id": "vm_12",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_12 (staging) shows SLA latency risk. Avg CPU 39.6%, Avg memory 51.6%, Total cost $10.04, Latency 391.8 ms."
+  },
+  {
+    "vm_id": "vm_13",
+    "environment": "dev",
+    "signals": [
+      "low memory usage",
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_13 (dev) shows low memory usage, SLA latency risk. Avg CPU 51.1%, Avg memory 27.4%, Total cost $14.46, Latency 413.0 ms."
+  },
+  {
+    "vm_id": "vm_13",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_13 (prod) shows SLA latency risk. Avg CPU 49.3%, Avg memory 59.9%, Total cost $7.90, Latency 440.2 ms."
+  },
+  {
+    "vm_id": "vm_13",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_13 (qa) shows SLA latency risk. Avg CPU 58.6%, Avg memory 65.8%, Total cost $5.08, Latency 370.2 ms."
+  },
+  {
+    "vm_id": "vm_13",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_13 (staging) shows SLA latency risk. Avg CPU 39.5%, Avg memory 64.4%, Total cost $3.90, Latency 524.0 ms."
+  },
+  {
+    "vm_id": "vm_14",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_14 (dev) shows SLA latency risk. Avg CPU 58.4%, Avg memory 56.5%, Total cost $11.07, Latency 438.4 ms."
+  },
+  {
+    "vm_id": "vm_14",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_14 (prod) shows SLA latency risk. Avg CPU 36.2%, Avg memory 68.3%, Total cost $3.72, Latency 311.9 ms."
+  },
+  {
+    "vm_id": "vm_14",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_14 (qa) shows SLA latency risk. Avg CPU 30.6%, Avg memory 68.9%, Total cost $6.68, Latency 309.4 ms."
+  },
+  {
+    "vm_id": "vm_14",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_14 (staging) shows SLA latency risk. Avg CPU 36.9%, Avg memory 62.4%, Total cost $4.35, Latency 405.5 ms."
+  },
+  {
+    "vm_id": "vm_15",
+    "environment": "dev",
+    "signals": [],
+    "summary": "VM vm_15 (dev) shows normal usage. Avg CPU 52.9%, Avg memory 45.4%, Total cost $14.79, Latency 238.0 ms."
+  },
+  {
+    "vm_id": "vm_15",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_15 (prod) shows normal usage. Avg CPU 39.6%, Avg memory 51.8%, Total cost $14.20, Latency 251.5 ms."
+  },
+  {
+    "vm_id": "vm_15",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_15 (qa) shows SLA latency risk. Avg CPU 24.3%, Avg memory 44.1%, Total cost $6.94, Latency 440.0 ms."
+  },
+  {
+    "vm_id": "vm_15",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_15 (staging) shows normal usage. Avg CPU 37.1%, Avg memory 55.3%, Total cost $1.99, Latency 279.7 ms."
+  },
+  {
+    "vm_id": "vm_16",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_16 (dev) shows SLA latency risk. Avg CPU 53.6%, Avg memory 54.7%, Total cost $13.38, Latency 430.6 ms."
+  },
+  {
+    "vm_id": "vm_16",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_16 (prod) shows SLA latency risk. Avg CPU 68.9%, Avg memory 60.3%, Total cost $2.94, Latency 523.8 ms."
+  },
+  {
+    "vm_id": "vm_16",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_16 (qa) shows normal usage. Avg CPU 60.9%, Avg memory 54.8%, Total cost $8.76, Latency 200.6 ms."
+  },
+  {
+    "vm_id": "vm_16",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_16 (staging) shows SLA latency risk. Avg CPU 42.7%, Avg memory 56.3%, Total cost $2.17, Latency 494.8 ms."
+  },
+  {
+    "vm_id": "vm_17",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_17 (dev) shows SLA latency risk. Avg CPU 48.7%, Avg memory 55.5%, Total cost $12.51, Latency 494.5 ms."
+  },
+  {
+    "vm_id": "vm_17",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_17 (prod) shows SLA latency risk. Avg CPU 70.4%, Avg memory 42.4%, Total cost $4.37, Latency 509.7 ms."
+  },
+  {
+    "vm_id": "vm_17",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_17 (qa) shows SLA latency risk. Avg CPU 42.0%, Avg memory 71.6%, Total cost $4.28, Latency 338.9 ms."
+  },
+  {
+    "vm_id": "vm_17",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_17 (staging) shows SLA latency risk. Avg CPU 45.5%, Avg memory 51.7%, Total cost $8.96, Latency 356.2 ms."
+  },
+  {
+    "vm_id": "vm_18",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_18 (dev) shows SLA latency risk. Avg CPU 53.3%, Avg memory 44.6%, Total cost $4.92, Latency 449.4 ms."
+  },
+  {
+    "vm_id": "vm_18",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_18 (prod) shows SLA latency risk. Avg CPU 32.4%, Avg memory 75.6%, Total cost $7.12, Latency 330.7 ms."
+  },
+  {
+    "vm_id": "vm_18",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_18 (qa) shows SLA latency risk. Avg CPU 52.3%, Avg memory 49.7%, Total cost $10.72, Latency 469.1 ms."
+  },
+  {
+    "vm_id": "vm_18",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_18 (staging) shows SLA latency risk. Avg CPU 62.1%, Avg memory 38.7%, Total cost $8.34, Latency 473.4 ms."
+  },
+  {
+    "vm_id": "vm_19",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_19 (dev) shows SLA latency risk. Avg CPU 52.6%, Avg memory 35.8%, Total cost $10.17, Latency 358.9 ms."
+  },
+  {
+    "vm_id": "vm_19",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_19 (prod) shows SLA latency risk. Avg CPU 41.3%, Avg memory 43.3%, Total cost $3.29, Latency 530.0 ms."
+  },
+  {
+    "vm_id": "vm_19",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_19 (qa) shows SLA latency risk. Avg CPU 49.4%, Avg memory 48.6%, Total cost $11.31, Latency 557.5 ms."
+  },
+  {
+    "vm_id": "vm_19",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_19 (staging) shows SLA latency risk. Avg CPU 45.9%, Avg memory 44.4%, Total cost $4.49, Latency 362.6 ms."
+  },
+  {
+    "vm_id": "vm_2",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_2 (dev) shows SLA latency risk. Avg CPU 36.7%, Avg memory 40.1%, Total cost $6.81, Latency 482.6 ms."
+  },
+  {
+    "vm_id": "vm_2",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_2 (prod) shows SLA latency risk. Avg CPU 59.6%, Avg memory 76.2%, Total cost $1.23, Latency 351.8 ms."
+  },
+  {
+    "vm_id": "vm_2",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_2 (qa) shows SLA latency risk. Avg CPU 51.8%, Avg memory 63.6%, Total cost $11.17, Latency 433.0 ms."
+  },
+  {
+    "vm_id": "vm_2",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_2 (staging) shows SLA latency risk. Avg CPU 58.5%, Avg memory 47.0%, Total cost $9.71, Latency 351.0 ms."
+  },
+  {
+    "vm_id": "vm_20",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_20 (dev) shows SLA latency risk. Avg CPU 55.6%, Avg memory 46.8%, Total cost $13.33, Latency 316.6 ms."
+  },
+  {
+    "vm_id": "vm_20",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_20 (prod) shows SLA latency risk. Avg CPU 43.5%, Avg memory 44.0%, Total cost $4.61, Latency 547.2 ms."
+  },
+  {
+    "vm_id": "vm_20",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_20 (qa) shows SLA latency risk. Avg CPU 49.7%, Avg memory 46.6%, Total cost $3.67, Latency 544.6 ms."
+  },
+  {
+    "vm_id": "vm_20",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_20 (staging) shows SLA latency risk. Avg CPU 35.6%, Avg memory 56.8%, Total cost $5.85, Latency 333.5 ms."
+  },
+  {
+    "vm_id": "vm_21",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_21 (dev) shows SLA latency risk. Avg CPU 53.7%, Avg memory 43.6%, Total cost $13.04, Latency 461.3 ms."
+  },
+  {
+    "vm_id": "vm_21",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_21 (prod) shows SLA latency risk. Avg CPU 37.5%, Avg memory 63.7%, Total cost $5.89, Latency 392.2 ms."
+  },
+  {
+    "vm_id": "vm_21",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_21 (qa) shows SLA latency risk. Avg CPU 40.6%, Avg memory 50.5%, Total cost $5.83, Latency 532.4 ms."
+  },
+  {
+    "vm_id": "vm_21",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_21 (staging) shows SLA latency risk. Avg CPU 58.1%, Avg memory 50.4%, Total cost $6.39, Latency 367.4 ms."
+  },
+  {
+    "vm_id": "vm_22",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_22 (dev) shows SLA latency risk. Avg CPU 55.6%, Avg memory 57.0%, Total cost $14.61, Latency 492.0 ms."
+  },
+  {
+    "vm_id": "vm_22",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_22 (prod) shows SLA latency risk. Avg CPU 65.0%, Avg memory 66.2%, Total cost $5.81, Latency 528.8 ms."
+  },
+  {
+    "vm_id": "vm_22",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_22 (qa) shows normal usage. Avg CPU 59.3%, Avg memory 66.9%, Total cost $7.60, Latency 257.0 ms."
+  },
+  {
+    "vm_id": "vm_22",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_22 (staging) shows SLA latency risk. Avg CPU 58.8%, Avg memory 68.2%, Total cost $6.54, Latency 414.0 ms."
+  },
+  {
+    "vm_id": "vm_23",
+    "environment": "dev",
+    "signals": [],
+    "summary": "VM vm_23 (dev) shows normal usage. Avg CPU 63.3%, Avg memory 52.4%, Total cost $3.60, Latency 222.0 ms."
+  },
+  {
+    "vm_id": "vm_23",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_23 (prod) shows SLA latency risk. Avg CPU 33.7%, Avg memory 48.1%, Total cost $4.13, Latency 456.2 ms."
+  },
+  {
+    "vm_id": "vm_23",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_23 (qa) shows SLA latency risk. Avg CPU 41.1%, Avg memory 61.7%, Total cost $11.61, Latency 553.6 ms."
+  },
+  {
+    "vm_id": "vm_23",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_23 (staging) shows SLA latency risk. Avg CPU 46.6%, Avg memory 56.5%, Total cost $9.61, Latency 377.5 ms."
+  },
+  {
+    "vm_id": "vm_24",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_24 (dev) shows SLA latency risk. Avg CPU 42.5%, Avg memory 47.0%, Total cost $4.75, Latency 494.2 ms."
+  },
+  {
+    "vm_id": "vm_24",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_24 (prod) shows SLA latency risk. Avg CPU 48.6%, Avg memory 48.6%, Total cost $6.06, Latency 491.9 ms."
+  },
+  {
+    "vm_id": "vm_24",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_24 (qa) shows SLA latency risk. Avg CPU 27.7%, Avg memory 42.4%, Total cost $4.51, Latency 325.4 ms."
+  },
+  {
+    "vm_id": "vm_24",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_24 (staging) shows SLA latency risk. Avg CPU 57.9%, Avg memory 59.5%, Total cost $9.03, Latency 451.7 ms."
+  },
+  {
+    "vm_id": "vm_25",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_25 (dev) shows SLA latency risk. Avg CPU 62.5%, Avg memory 48.8%, Total cost $9.95, Latency 447.9 ms."
+  },
+  {
+    "vm_id": "vm_25",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_25 (prod) shows SLA latency risk. Avg CPU 63.7%, Avg memory 68.4%, Total cost $3.28, Latency 432.3 ms."
+  },
+  {
+    "vm_id": "vm_25",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_25 (qa) shows SLA latency risk. Avg CPU 45.7%, Avg memory 39.9%, Total cost $8.79, Latency 351.4 ms."
+  },
+  {
+    "vm_id": "vm_25",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_25 (staging) shows SLA latency risk. Avg CPU 32.2%, Avg memory 31.3%, Total cost $5.68, Latency 558.5 ms."
+  },
+  {
+    "vm_id": "vm_26",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_26 (dev) shows SLA latency risk. Avg CPU 57.6%, Avg memory 46.8%, Total cost $10.38, Latency 526.2 ms."
+  },
+  {
+    "vm_id": "vm_26",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_26 (prod) shows normal usage. Avg CPU 50.0%, Avg memory 46.1%, Total cost $5.65, Latency 240.9 ms."
+  },
+  {
+    "vm_id": "vm_26",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_26 (qa) shows SLA latency risk. Avg CPU 52.1%, Avg memory 48.6%, Total cost $5.51, Latency 303.2 ms."
+  },
+  {
+    "vm_id": "vm_26",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_26 (staging) shows SLA latency risk. Avg CPU 52.6%, Avg memory 36.8%, Total cost $7.46, Latency 512.1 ms."
+  },
+  {
+    "vm_id": "vm_27",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_27 (dev) shows SLA latency risk. Avg CPU 58.4%, Avg memory 51.1%, Total cost $12.51, Latency 510.9 ms."
+  },
+  {
+    "vm_id": "vm_27",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_27 (prod) shows SLA latency risk. Avg CPU 31.2%, Avg memory 68.9%, Total cost $3.72, Latency 677.8 ms."
+  },
+  {
+    "vm_id": "vm_27",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_27 (qa) shows SLA latency risk. Avg CPU 39.5%, Avg memory 52.5%, Total cost $13.36, Latency 329.3 ms."
+  },
+  {
+    "vm_id": "vm_27",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_27 (staging) shows SLA latency risk. Avg CPU 51.0%, Avg memory 54.1%, Total cost $10.52, Latency 441.3 ms."
+  },
+  {
+    "vm_id": "vm_28",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_28 (dev) shows SLA latency risk. Avg CPU 66.1%, Avg memory 33.7%, Total cost $8.47, Latency 394.0 ms."
+  },
+  {
+    "vm_id": "vm_28",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_28 (prod) shows SLA latency risk. Avg CPU 71.2%, Avg memory 46.3%, Total cost $9.21, Latency 425.8 ms."
+  },
+  {
+    "vm_id": "vm_28",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_28 (qa) shows normal usage. Avg CPU 55.2%, Avg memory 59.9%, Total cost $5.35, Latency 271.6 ms."
+  },
+  {
+    "vm_id": "vm_28",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_28 (staging) shows SLA latency risk. Avg CPU 50.8%, Avg memory 53.6%, Total cost $7.93, Latency 534.1 ms."
+  },
+  {
+    "vm_id": "vm_29",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_29 (dev) shows SLA latency risk. Avg CPU 50.5%, Avg memory 39.4%, Total cost $11.66, Latency 316.2 ms."
+  },
+  {
+    "vm_id": "vm_29",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_29 (prod) shows SLA latency risk. Avg CPU 50.6%, Avg memory 52.5%, Total cost $6.30, Latency 589.2 ms."
+  },
+  {
+    "vm_id": "vm_29",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_29 (qa) shows SLA latency risk. Avg CPU 51.6%, Avg memory 60.5%, Total cost $3.00, Latency 391.9 ms."
+  },
+  {
+    "vm_id": "vm_29",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_29 (staging) shows SLA latency risk. Avg CPU 57.2%, Avg memory 43.5%, Total cost $6.83, Latency 482.5 ms."
+  },
+  {
+    "vm_id": "vm_3",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_3 (dev) shows SLA latency risk. Avg CPU 52.0%, Avg memory 38.8%, Total cost $16.84, Latency 389.8 ms."
+  },
+  {
+    "vm_id": "vm_3",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_3 (prod) shows SLA latency risk. Avg CPU 48.2%, Avg memory 64.0%, Total cost $6.55, Latency 437.1 ms."
+  },
+  {
+    "vm_id": "vm_3",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_3 (qa) shows SLA latency risk. Avg CPU 50.9%, Avg memory 42.0%, Total cost $10.98, Latency 373.3 ms."
+  },
+  {
+    "vm_id": "vm_3",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_3 (staging) shows SLA latency risk. Avg CPU 48.7%, Avg memory 70.5%, Total cost $4.47, Latency 449.4 ms."
+  },
+  {
+    "vm_id": "vm_30",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_30 (dev) shows SLA latency risk. Avg CPU 45.6%, Avg memory 47.1%, Total cost $6.82, Latency 533.1 ms."
+  },
+  {
+    "vm_id": "vm_30",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_30 (prod) shows SLA latency risk. Avg CPU 57.1%, Avg memory 48.7%, Total cost $10.25, Latency 544.0 ms."
+  },
+  {
+    "vm_id": "vm_30",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_30 (qa) shows normal usage. Avg CPU 54.1%, Avg memory 35.8%, Total cost $2.91, Latency 275.0 ms."
+  },
+  {
+    "vm_id": "vm_30",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_30 (staging) shows SLA latency risk. Avg CPU 47.2%, Avg memory 44.6%, Total cost $13.00, Latency 447.0 ms."
+  },
+  {
+    "vm_id": "vm_31",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_31 (dev) shows SLA latency risk. Avg CPU 42.3%, Avg memory 49.8%, Total cost $8.33, Latency 362.7 ms."
+  },
+  {
+    "vm_id": "vm_31",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_31 (prod) shows SLA latency risk. Avg CPU 42.6%, Avg memory 42.5%, Total cost $10.15, Latency 430.2 ms."
+  },
+  {
+    "vm_id": "vm_31",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_31 (qa) shows SLA latency risk. Avg CPU 51.6%, Avg memory 62.4%, Total cost $8.73, Latency 542.6 ms."
+  },
+  {
+    "vm_id": "vm_31",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_31 (staging) shows SLA latency risk. Avg CPU 63.3%, Avg memory 44.7%, Total cost $4.25, Latency 388.3 ms."
+  },
+  {
+    "vm_id": "vm_32",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_32 (dev) shows SLA latency risk. Avg CPU 51.6%, Avg memory 47.9%, Total cost $6.96, Latency 300.8 ms."
+  },
+  {
+    "vm_id": "vm_32",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_32 (prod) shows SLA latency risk. Avg CPU 68.5%, Avg memory 63.4%, Total cost $6.05, Latency 321.9 ms."
+  },
+  {
+    "vm_id": "vm_32",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_32 (qa) shows SLA latency risk. Avg CPU 65.4%, Avg memory 38.5%, Total cost $10.83, Latency 454.8 ms."
+  },
+  {
+    "vm_id": "vm_32",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_32 (staging) shows SLA latency risk. Avg CPU 47.7%, Avg memory 41.2%, Total cost $8.39, Latency 416.8 ms."
+  },
+  {
+    "vm_id": "vm_33",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_33 (dev) shows SLA latency risk. Avg CPU 53.1%, Avg memory 50.7%, Total cost $10.91, Latency 345.5 ms."
+  },
+  {
+    "vm_id": "vm_33",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_33 (prod) shows normal usage. Avg CPU 43.5%, Avg memory 57.4%, Total cost $8.06, Latency 273.9 ms."
+  },
+  {
+    "vm_id": "vm_33",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_33 (qa) shows SLA latency risk. Avg CPU 47.6%, Avg memory 52.0%, Total cost $13.13, Latency 314.0 ms."
+  },
+  {
+    "vm_id": "vm_33",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_33 (staging) shows normal usage. Avg CPU 60.4%, Avg memory 55.4%, Total cost $7.04, Latency 286.0 ms."
+  },
+  {
+    "vm_id": "vm_34",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_34 (dev) shows SLA latency risk. Avg CPU 49.1%, Avg memory 53.6%, Total cost $11.54, Latency 334.0 ms."
+  },
+  {
+    "vm_id": "vm_34",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_34 (prod) shows SLA latency risk. Avg CPU 58.5%, Avg memory 51.0%, Total cost $8.89, Latency 526.5 ms."
+  },
+  {
+    "vm_id": "vm_34",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_34 (qa) shows normal usage. Avg CPU 58.5%, Avg memory 39.5%, Total cost $8.73, Latency 211.1 ms."
+  },
+  {
+    "vm_id": "vm_34",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_34 (staging) shows SLA latency risk. Avg CPU 25.2%, Avg memory 76.4%, Total cost $3.22, Latency 732.6 ms."
+  },
+  {
+    "vm_id": "vm_35",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_35 (dev) shows SLA latency risk. Avg CPU 49.0%, Avg memory 40.1%, Total cost $5.86, Latency 316.5 ms."
+  },
+  {
+    "vm_id": "vm_35",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_35 (prod) shows SLA latency risk. Avg CPU 58.7%, Avg memory 41.9%, Total cost $6.31, Latency 313.8 ms."
+  },
+  {
+    "vm_id": "vm_35",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_35 (qa) shows SLA latency risk. Avg CPU 60.6%, Avg memory 46.3%, Total cost $8.58, Latency 474.9 ms."
+  },
+  {
+    "vm_id": "vm_35",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_35 (staging) shows SLA latency risk. Avg CPU 24.0%, Avg memory 63.2%, Total cost $1.61, Latency 481.1 ms."
+  },
+  {
+    "vm_id": "vm_36",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_36 (dev) shows SLA latency risk. Avg CPU 51.1%, Avg memory 38.5%, Total cost $8.18, Latency 310.9 ms."
+  },
+  {
+    "vm_id": "vm_36",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_36 (prod) shows normal usage. Avg CPU 38.4%, Avg memory 54.2%, Total cost $6.42, Latency 283.5 ms."
+  },
+  {
+    "vm_id": "vm_36",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_36 (qa) shows SLA latency risk. Avg CPU 44.7%, Avg memory 62.1%, Total cost $7.18, Latency 494.6 ms."
+  },
+  {
+    "vm_id": "vm_36",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_36 (staging) shows SLA latency risk. Avg CPU 57.1%, Avg memory 47.4%, Total cost $9.73, Latency 424.7 ms."
+  },
+  {
+    "vm_id": "vm_37",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_37 (dev) shows SLA latency risk. Avg CPU 47.8%, Avg memory 66.8%, Total cost $9.18, Latency 413.2 ms."
+  },
+  {
+    "vm_id": "vm_37",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_37 (prod) shows SLA latency risk. Avg CPU 39.3%, Avg memory 63.2%, Total cost $5.52, Latency 406.9 ms."
+  },
+  {
+    "vm_id": "vm_37",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_37 (qa) shows SLA latency risk. Avg CPU 61.7%, Avg memory 51.1%, Total cost $6.63, Latency 313.2 ms."
+  },
+  {
+    "vm_id": "vm_37",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_37 (staging) shows normal usage. Avg CPU 61.4%, Avg memory 39.9%, Total cost $9.21, Latency 247.7 ms."
+  },
+  {
+    "vm_id": "vm_38",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_38 (dev) shows SLA latency risk. Avg CPU 47.5%, Avg memory 37.6%, Total cost $13.50, Latency 434.3 ms."
+  },
+  {
+    "vm_id": "vm_38",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_38 (prod) shows SLA latency risk. Avg CPU 46.1%, Avg memory 38.8%, Total cost $9.46, Latency 448.4 ms."
+  },
+  {
+    "vm_id": "vm_38",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_38 (qa) shows SLA latency risk. Avg CPU 24.0%, Avg memory 49.6%, Total cost $3.80, Latency 605.8 ms."
+  },
+  {
+    "vm_id": "vm_38",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_38 (staging) shows SLA latency risk. Avg CPU 30.7%, Avg memory 46.7%, Total cost $5.88, Latency 339.8 ms."
+  },
+  {
+    "vm_id": "vm_39",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_39 (dev) shows SLA latency risk. Avg CPU 47.8%, Avg memory 52.0%, Total cost $8.93, Latency 405.8 ms."
+  },
+  {
+    "vm_id": "vm_39",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_39 (prod) shows normal usage. Avg CPU 29.2%, Avg memory 47.9%, Total cost $2.03, Latency 61.8 ms."
+  },
+  {
+    "vm_id": "vm_39",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_39 (qa) shows SLA latency risk. Avg CPU 38.3%, Avg memory 49.1%, Total cost $12.22, Latency 467.7 ms."
+  },
+  {
+    "vm_id": "vm_39",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_39 (staging) shows SLA latency risk. Avg CPU 60.1%, Avg memory 46.7%, Total cost $5.62, Latency 565.3 ms."
+  },
+  {
+    "vm_id": "vm_4",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_4 (dev) shows SLA latency risk. Avg CPU 53.0%, Avg memory 53.3%, Total cost $13.87, Latency 346.0 ms."
+  },
+  {
+    "vm_id": "vm_4",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_4 (prod) shows SLA latency risk. Avg CPU 53.3%, Avg memory 30.2%, Total cost $10.08, Latency 418.9 ms."
+  },
+  {
+    "vm_id": "vm_4",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_4 (qa) shows SLA latency risk. Avg CPU 32.3%, Avg memory 40.5%, Total cost $5.45, Latency 536.1 ms."
+  },
+  {
+    "vm_id": "vm_4",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_4 (staging) shows SLA latency risk. Avg CPU 22.9%, Avg memory 73.6%, Total cost $3.24, Latency 478.4 ms."
+  },
+  {
+    "vm_id": "vm_40",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_40 (dev) shows SLA latency risk. Avg CPU 28.9%, Avg memory 51.4%, Total cost $14.59, Latency 321.0 ms."
+  },
+  {
+    "vm_id": "vm_40",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_40 (prod) shows normal usage. Avg CPU 33.6%, Avg memory 43.7%, Total cost $10.33, Latency 264.6 ms."
+  },
+  {
+    "vm_id": "vm_40",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_40 (qa) shows SLA latency risk. Avg CPU 52.0%, Avg memory 57.6%, Total cost $3.79, Latency 713.5 ms."
+  },
+  {
+    "vm_id": "vm_40",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_40 (staging) shows SLA latency risk. Avg CPU 33.8%, Avg memory 33.7%, Total cost $3.58, Latency 399.7 ms."
+  },
+  {
+    "vm_id": "vm_41",
+    "environment": "dev",
+    "signals": [],
+    "summary": "VM vm_41 (dev) shows normal usage. Avg CPU 53.3%, Avg memory 48.5%, Total cost $11.96, Latency 296.1 ms."
+  },
+  {
+    "vm_id": "vm_41",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_41 (prod) shows SLA latency risk. Avg CPU 32.3%, Avg memory 32.9%, Total cost $5.41, Latency 468.6 ms."
+  },
+  {
+    "vm_id": "vm_41",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_41 (qa) shows SLA latency risk. Avg CPU 59.3%, Avg memory 47.3%, Total cost $8.01, Latency 316.7 ms."
+  },
+  {
+    "vm_id": "vm_41",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_41 (staging) shows SLA latency risk. Avg CPU 55.9%, Avg memory 43.1%, Total cost $6.97, Latency 437.7 ms."
+  },
+  {
+    "vm_id": "vm_42",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_42 (dev) shows SLA latency risk. Avg CPU 54.1%, Avg memory 61.8%, Total cost $10.96, Latency 352.1 ms."
+  },
+  {
+    "vm_id": "vm_42",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_42 (prod) shows SLA latency risk. Avg CPU 42.0%, Avg memory 49.5%, Total cost $7.86, Latency 544.3 ms."
+  },
+  {
+    "vm_id": "vm_42",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_42 (qa) shows SLA latency risk. Avg CPU 68.6%, Avg memory 62.1%, Total cost $7.07, Latency 367.3 ms."
+  },
+  {
+    "vm_id": "vm_42",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_42 (staging) shows SLA latency risk. Avg CPU 47.5%, Avg memory 52.5%, Total cost $5.57, Latency 329.2 ms."
+  },
+  {
+    "vm_id": "vm_43",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_43 (dev) shows SLA latency risk. Avg CPU 57.0%, Avg memory 50.0%, Total cost $14.87, Latency 416.8 ms."
+  },
+  {
+    "vm_id": "vm_43",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_43 (prod) shows SLA latency risk. Avg CPU 52.2%, Avg memory 53.2%, Total cost $8.66, Latency 564.8 ms."
+  },
+  {
+    "vm_id": "vm_43",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_43 (qa) shows normal usage. Avg CPU 46.2%, Avg memory 48.1%, Total cost $5.37, Latency 270.7 ms."
+  },
+  {
+    "vm_id": "vm_43",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_43 (staging) shows SLA latency risk. Avg CPU 27.7%, Avg memory 64.3%, Total cost $5.05, Latency 460.9 ms."
+  },
+  {
+    "vm_id": "vm_44",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_44 (dev) shows SLA latency risk. Avg CPU 48.9%, Avg memory 52.5%, Total cost $12.96, Latency 448.6 ms."
+  },
+  {
+    "vm_id": "vm_44",
+    "environment": "prod",
+    "signals": [
+      "low CPU utilization",
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_44 (prod) shows low CPU utilization, SLA latency risk. Avg CPU 17.4%, Avg memory 42.5%, Total cost $4.52, Latency 570.8 ms."
+  },
+  {
+    "vm_id": "vm_44",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_44 (qa) shows SLA latency risk. Avg CPU 40.6%, Avg memory 67.6%, Total cost $8.35, Latency 463.4 ms."
+  },
+  {
+    "vm_id": "vm_44",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_44 (staging) shows SLA latency risk. Avg CPU 57.7%, Avg memory 36.6%, Total cost $6.35, Latency 453.1 ms."
+  },
+  {
+    "vm_id": "vm_45",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_45 (dev) shows SLA latency risk. Avg CPU 39.3%, Avg memory 55.9%, Total cost $8.53, Latency 473.9 ms."
+  },
+  {
+    "vm_id": "vm_45",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_45 (prod) shows SLA latency risk. Avg CPU 46.3%, Avg memory 57.0%, Total cost $10.37, Latency 448.1 ms."
+  },
+  {
+    "vm_id": "vm_45",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_45 (qa) shows SLA latency risk. Avg CPU 49.8%, Avg memory 45.6%, Total cost $10.87, Latency 597.6 ms."
+  },
+  {
+    "vm_id": "vm_45",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_45 (staging) shows normal usage. Avg CPU 62.2%, Avg memory 59.7%, Total cost $5.58, Latency 196.7 ms."
+  },
+  {
+    "vm_id": "vm_46",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_46 (dev) shows SLA latency risk. Avg CPU 66.2%, Avg memory 49.5%, Total cost $15.36, Latency 478.4 ms."
+  },
+  {
+    "vm_id": "vm_46",
+    "environment": "prod",
+    "signals": [
+      "low memory usage",
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_46 (prod) shows low memory usage, SLA latency risk. Avg CPU 43.7%, Avg memory 27.9%, Total cost $1.38, Latency 302.5 ms."
+  },
+  {
+    "vm_id": "vm_46",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_46 (qa) shows SLA latency risk. Avg CPU 59.7%, Avg memory 48.7%, Total cost $6.48, Latency 416.2 ms."
+  },
+  {
+    "vm_id": "vm_46",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_46 (staging) shows normal usage. Avg CPU 46.3%, Avg memory 59.6%, Total cost $5.60, Latency 299.5 ms."
+  },
+  {
+    "vm_id": "vm_47",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_47 (dev) shows SLA latency risk. Avg CPU 52.2%, Avg memory 44.9%, Total cost $12.00, Latency 337.4 ms."
+  },
+  {
+    "vm_id": "vm_47",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_47 (prod) shows SLA latency risk. Avg CPU 49.0%, Avg memory 48.3%, Total cost $11.32, Latency 352.5 ms."
+  },
+  {
+    "vm_id": "vm_47",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_47 (qa) shows SLA latency risk. Avg CPU 72.0%, Avg memory 66.7%, Total cost $9.29, Latency 426.7 ms."
+  },
+  {
+    "vm_id": "vm_47",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_47 (staging) shows SLA latency risk. Avg CPU 30.4%, Avg memory 64.1%, Total cost $1.81, Latency 375.0 ms."
+  },
+  {
+    "vm_id": "vm_48",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_48 (dev) shows SLA latency risk. Avg CPU 67.2%, Avg memory 51.1%, Total cost $8.29, Latency 390.6 ms."
+  },
+  {
+    "vm_id": "vm_48",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_48 (prod) shows SLA latency risk. Avg CPU 61.2%, Avg memory 48.0%, Total cost $4.24, Latency 416.3 ms."
+  },
+  {
+    "vm_id": "vm_48",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_48 (qa) shows normal usage. Avg CPU 45.5%, Avg memory 50.6%, Total cost $7.42, Latency 282.4 ms."
+  },
+  {
+    "vm_id": "vm_48",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_48 (staging) shows SLA latency risk. Avg CPU 54.5%, Avg memory 60.5%, Total cost $4.55, Latency 308.3 ms."
+  },
+  {
+    "vm_id": "vm_49",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_49 (dev) shows SLA latency risk. Avg CPU 27.0%, Avg memory 46.9%, Total cost $10.68, Latency 428.7 ms."
+  },
+  {
+    "vm_id": "vm_49",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_49 (prod) shows SLA latency risk. Avg CPU 43.5%, Avg memory 55.4%, Total cost $1.58, Latency 671.7 ms."
+  },
+  {
+    "vm_id": "vm_49",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_49 (qa) shows SLA latency risk. Avg CPU 47.7%, Avg memory 47.3%, Total cost $10.62, Latency 389.1 ms."
+  },
+  {
+    "vm_id": "vm_49",
+    "environment": "staging",
+    "signals": [
+      "low memory usage",
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_49 (staging) shows low memory usage, SLA latency risk. Avg CPU 42.4%, Avg memory 26.3%, Total cost $4.50, Latency 399.0 ms."
+  },
+  {
+    "vm_id": "vm_5",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_5 (dev) shows SLA latency risk. Avg CPU 61.4%, Avg memory 42.9%, Total cost $7.62, Latency 402.9 ms."
+  },
+  {
+    "vm_id": "vm_5",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_5 (prod) shows SLA latency risk. Avg CPU 60.2%, Avg memory 56.6%, Total cost $6.97, Latency 349.2 ms."
+  },
+  {
+    "vm_id": "vm_5",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_5 (qa) shows SLA latency risk. Avg CPU 51.1%, Avg memory 56.3%, Total cost $10.82, Latency 379.3 ms."
+  },
+  {
+    "vm_id": "vm_5",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_5 (staging) shows SLA latency risk. Avg CPU 61.7%, Avg memory 41.9%, Total cost $4.94, Latency 400.0 ms."
+  },
+  {
+    "vm_id": "vm_50",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_50 (dev) shows SLA latency risk. Avg CPU 37.9%, Avg memory 50.6%, Total cost $16.65, Latency 420.9 ms."
+  },
+  {
+    "vm_id": "vm_50",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_50 (prod) shows SLA latency risk. Avg CPU 28.1%, Avg memory 46.0%, Total cost $4.23, Latency 304.7 ms."
+  },
+  {
+    "vm_id": "vm_50",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_50 (qa) shows SLA latency risk. Avg CPU 43.6%, Avg memory 43.2%, Total cost $4.29, Latency 400.7 ms."
+  },
+  {
+    "vm_id": "vm_50",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_50 (staging) shows SLA latency risk. Avg CPU 50.6%, Avg memory 60.3%, Total cost $7.54, Latency 486.4 ms."
+  },
+  {
+    "vm_id": "vm_51",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_51 (dev) shows SLA latency risk. Avg CPU 46.4%, Avg memory 59.0%, Total cost $5.00, Latency 386.6 ms."
+  },
+  {
+    "vm_id": "vm_51",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_51 (prod) shows SLA latency risk. Avg CPU 42.7%, Avg memory 58.4%, Total cost $18.09, Latency 441.4 ms."
+  },
+  {
+    "vm_id": "vm_51",
+    "environment": "qa",
+    "signals": [
+      "low memory usage",
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_51 (qa) shows low memory usage, SLA latency risk. Avg CPU 32.5%, Avg memory 29.6%, Total cost $5.96, Latency 371.4 ms."
+  },
+  {
+    "vm_id": "vm_51",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_51 (staging) shows normal usage. Avg CPU 39.7%, Avg memory 68.5%, Total cost $5.25, Latency 250.8 ms."
+  },
+  {
+    "vm_id": "vm_52",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_52 (dev) shows SLA latency risk. Avg CPU 53.2%, Avg memory 33.7%, Total cost $15.55, Latency 456.1 ms."
+  },
+  {
+    "vm_id": "vm_52",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_52 (prod) shows SLA latency risk. Avg CPU 41.1%, Avg memory 55.6%, Total cost $10.86, Latency 426.7 ms."
+  },
+  {
+    "vm_id": "vm_52",
+    "environment": "qa",
+    "signals": [
+      "low memory usage",
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_52 (qa) shows low memory usage, SLA latency risk. Avg CPU 48.4%, Avg memory 29.2%, Total cost $3.54, Latency 379.3 ms."
+  },
+  {
+    "vm_id": "vm_52",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_52 (staging) shows SLA latency risk. Avg CPU 45.9%, Avg memory 53.2%, Total cost $3.16, Latency 446.2 ms."
+  },
+  {
+    "vm_id": "vm_53",
+    "environment": "dev",
+    "signals": [],
+    "summary": "VM vm_53 (dev) shows normal usage. Avg CPU 39.8%, Avg memory 33.2%, Total cost $12.57, Latency 261.9 ms."
+  },
+  {
+    "vm_id": "vm_53",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_53 (prod) shows normal usage. Avg CPU 46.6%, Avg memory 40.7%, Total cost $3.74, Latency 237.9 ms."
+  },
+  {
+    "vm_id": "vm_53",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_53 (qa) shows SLA latency risk. Avg CPU 55.6%, Avg memory 50.8%, Total cost $17.93, Latency 356.9 ms."
+  },
+  {
+    "vm_id": "vm_53",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_53 (staging) shows normal usage. Avg CPU 26.3%, Avg memory 48.2%, Total cost $2.54, Latency 281.4 ms."
+  },
+  {
+    "vm_id": "vm_54",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_54 (dev) shows SLA latency risk. Avg CPU 50.8%, Avg memory 58.6%, Total cost $6.74, Latency 360.7 ms."
+  },
+  {
+    "vm_id": "vm_54",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_54 (prod) shows normal usage. Avg CPU 67.2%, Avg memory 31.7%, Total cost $1.45, Latency 240.0 ms."
+  },
+  {
+    "vm_id": "vm_54",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_54 (qa) shows SLA latency risk. Avg CPU 37.9%, Avg memory 56.4%, Total cost $4.70, Latency 459.4 ms."
+  },
+  {
+    "vm_id": "vm_54",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_54 (staging) shows normal usage. Avg CPU 49.1%, Avg memory 53.6%, Total cost $14.11, Latency 233.5 ms."
+  },
+  {
+    "vm_id": "vm_55",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_55 (dev) shows SLA latency risk. Avg CPU 44.1%, Avg memory 31.6%, Total cost $8.22, Latency 405.7 ms."
+  },
+  {
+    "vm_id": "vm_55",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_55 (prod) shows SLA latency risk. Avg CPU 41.1%, Avg memory 44.1%, Total cost $3.19, Latency 549.9 ms."
+  },
+  {
+    "vm_id": "vm_55",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_55 (qa) shows SLA latency risk. Avg CPU 50.8%, Avg memory 40.2%, Total cost $5.00, Latency 464.6 ms."
+  },
+  {
+    "vm_id": "vm_55",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_55 (staging) shows SLA latency risk. Avg CPU 32.9%, Avg memory 36.5%, Total cost $5.93, Latency 314.3 ms."
+  },
+  {
+    "vm_id": "vm_56",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_56 (dev) shows SLA latency risk. Avg CPU 52.6%, Avg memory 61.9%, Total cost $7.50, Latency 548.5 ms."
+  },
+  {
+    "vm_id": "vm_56",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_56 (prod) shows SLA latency risk. Avg CPU 57.0%, Avg memory 54.2%, Total cost $7.53, Latency 375.7 ms."
+  },
+  {
+    "vm_id": "vm_56",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_56 (qa) shows SLA latency risk. Avg CPU 43.4%, Avg memory 49.5%, Total cost $7.99, Latency 482.5 ms."
+  },
+  {
+    "vm_id": "vm_56",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_56 (staging) shows SLA latency risk. Avg CPU 51.2%, Avg memory 58.0%, Total cost $10.80, Latency 428.6 ms."
+  },
+  {
+    "vm_id": "vm_57",
+    "environment": "dev",
+    "signals": [],
+    "summary": "VM vm_57 (dev) shows normal usage. Avg CPU 41.4%, Avg memory 53.7%, Total cost $10.62, Latency 246.8 ms."
+  },
+  {
+    "vm_id": "vm_57",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_57 (prod) shows SLA latency risk. Avg CPU 80.0%, Avg memory 64.4%, Total cost $0.78, Latency 455.9 ms."
+  },
+  {
+    "vm_id": "vm_57",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_57 (qa) shows SLA latency risk. Avg CPU 53.8%, Avg memory 46.0%, Total cost $14.29, Latency 522.5 ms."
+  },
+  {
+    "vm_id": "vm_57",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_57 (staging) shows SLA latency risk. Avg CPU 60.4%, Avg memory 72.7%, Total cost $9.17, Latency 362.1 ms."
+  },
+  {
+    "vm_id": "vm_58",
+    "environment": "dev",
+    "signals": [],
+    "summary": "VM vm_58 (dev) shows normal usage. Avg CPU 55.6%, Avg memory 66.6%, Total cost $7.07, Latency 287.1 ms."
+  },
+  {
+    "vm_id": "vm_58",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_58 (prod) shows SLA latency risk. Avg CPU 42.5%, Avg memory 42.8%, Total cost $5.99, Latency 593.9 ms."
+  },
+  {
+    "vm_id": "vm_58",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_58 (qa) shows SLA latency risk. Avg CPU 53.5%, Avg memory 46.6%, Total cost $6.69, Latency 412.0 ms."
+  },
+  {
+    "vm_id": "vm_58",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_58 (staging) shows SLA latency risk. Avg CPU 54.3%, Avg memory 65.3%, Total cost $9.66, Latency 389.0 ms."
+  },
+  {
+    "vm_id": "vm_59",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_59 (dev) shows SLA latency risk. Avg CPU 49.1%, Avg memory 31.3%, Total cost $9.47, Latency 464.1 ms."
+  },
+  {
+    "vm_id": "vm_59",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_59 (prod) shows SLA latency risk. Avg CPU 25.6%, Avg memory 34.2%, Total cost $2.57, Latency 591.6 ms."
+  },
+  {
+    "vm_id": "vm_59",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_59 (qa) shows SLA latency risk. Avg CPU 49.9%, Avg memory 54.4%, Total cost $10.66, Latency 457.4 ms."
+  },
+  {
+    "vm_id": "vm_59",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_59 (staging) shows SLA latency risk. Avg CPU 55.9%, Avg memory 47.5%, Total cost $8.47, Latency 447.2 ms."
+  },
+  {
+    "vm_id": "vm_6",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_6 (dev) shows SLA latency risk. Avg CPU 53.0%, Avg memory 43.5%, Total cost $11.69, Latency 441.8 ms."
+  },
+  {
+    "vm_id": "vm_6",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_6 (prod) shows SLA latency risk. Avg CPU 43.6%, Avg memory 53.2%, Total cost $6.30, Latency 381.9 ms."
+  },
+  {
+    "vm_id": "vm_6",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_6 (qa) shows SLA latency risk. Avg CPU 54.5%, Avg memory 42.3%, Total cost $6.42, Latency 322.8 ms."
+  },
+  {
+    "vm_id": "vm_6",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_6 (staging) shows SLA latency risk. Avg CPU 27.5%, Avg memory 53.6%, Total cost $8.39, Latency 530.9 ms."
+  },
+  {
+    "vm_id": "vm_60",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_60 (dev) shows SLA latency risk. Avg CPU 34.0%, Avg memory 40.8%, Total cost $13.08, Latency 411.6 ms."
+  },
+  {
+    "vm_id": "vm_60",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_60 (prod) shows normal usage. Avg CPU 55.5%, Avg memory 34.2%, Total cost $8.76, Latency 239.6 ms."
+  },
+  {
+    "vm_id": "vm_60",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_60 (qa) shows SLA latency risk. Avg CPU 51.1%, Avg memory 42.2%, Total cost $5.71, Latency 497.3 ms."
+  },
+  {
+    "vm_id": "vm_60",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_60 (staging) shows SLA latency risk. Avg CPU 54.7%, Avg memory 48.4%, Total cost $5.02, Latency 446.1 ms."
+  },
+  {
+    "vm_id": "vm_61",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_61 (dev) shows SLA latency risk. Avg CPU 42.1%, Avg memory 42.5%, Total cost $13.71, Latency 500.1 ms."
+  },
+  {
+    "vm_id": "vm_61",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_61 (prod) shows normal usage. Avg CPU 35.6%, Avg memory 36.8%, Total cost $4.90, Latency 277.7 ms."
+  },
+  {
+    "vm_id": "vm_61",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_61 (qa) shows SLA latency risk. Avg CPU 49.4%, Avg memory 48.6%, Total cost $8.63, Latency 508.4 ms."
+  },
+  {
+    "vm_id": "vm_61",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_61 (staging) shows SLA latency risk. Avg CPU 57.0%, Avg memory 47.6%, Total cost $6.43, Latency 418.1 ms."
+  },
+  {
+    "vm_id": "vm_62",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_62 (dev) shows SLA latency risk. Avg CPU 35.2%, Avg memory 47.0%, Total cost $13.89, Latency 446.3 ms."
+  },
+  {
+    "vm_id": "vm_62",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_62 (prod) shows SLA latency risk. Avg CPU 53.5%, Avg memory 51.0%, Total cost $3.22, Latency 439.4 ms."
+  },
+  {
+    "vm_id": "vm_62",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_62 (qa) shows SLA latency risk. Avg CPU 54.4%, Avg memory 74.7%, Total cost $6.48, Latency 373.1 ms."
+  },
+  {
+    "vm_id": "vm_62",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_62 (staging) shows SLA latency risk. Avg CPU 22.2%, Avg memory 49.7%, Total cost $5.57, Latency 510.3 ms."
+  },
+  {
+    "vm_id": "vm_63",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_63 (dev) shows SLA latency risk. Avg CPU 47.4%, Avg memory 57.3%, Total cost $12.63, Latency 315.6 ms."
+  },
+  {
+    "vm_id": "vm_63",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_63 (prod) shows normal usage. Avg CPU 58.0%, Avg memory 52.3%, Total cost $4.28, Latency 256.4 ms."
+  },
+  {
+    "vm_id": "vm_63",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_63 (qa) shows SLA latency risk. Avg CPU 45.4%, Avg memory 53.8%, Total cost $7.87, Latency 396.9 ms."
+  },
+  {
+    "vm_id": "vm_63",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_63 (staging) shows SLA latency risk. Avg CPU 47.2%, Avg memory 53.9%, Total cost $6.04, Latency 377.4 ms."
+  },
+  {
+    "vm_id": "vm_64",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_64 (dev) shows SLA latency risk. Avg CPU 62.3%, Avg memory 60.5%, Total cost $13.57, Latency 357.1 ms."
+  },
+  {
+    "vm_id": "vm_64",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_64 (prod) shows normal usage. Avg CPU 63.4%, Avg memory 41.6%, Total cost $4.02, Latency 226.5 ms."
+  },
+  {
+    "vm_id": "vm_64",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_64 (qa) shows SLA latency risk. Avg CPU 50.7%, Avg memory 66.1%, Total cost $1.94, Latency 594.5 ms."
+  },
+  {
+    "vm_id": "vm_64",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_64 (staging) shows normal usage. Avg CPU 61.9%, Avg memory 60.9%, Total cost $9.90, Latency 291.4 ms."
+  },
+  {
+    "vm_id": "vm_65",
+    "environment": "dev",
+    "signals": [],
+    "summary": "VM vm_65 (dev) shows normal usage. Avg CPU 37.7%, Avg memory 34.7%, Total cost $7.67, Latency 259.4 ms."
+  },
+  {
+    "vm_id": "vm_65",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_65 (prod) shows normal usage. Avg CPU 41.7%, Avg memory 55.4%, Total cost $10.18, Latency 270.7 ms."
+  },
+  {
+    "vm_id": "vm_65",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_65 (qa) shows SLA latency risk. Avg CPU 34.1%, Avg memory 43.6%, Total cost $5.51, Latency 371.0 ms."
+  },
+  {
+    "vm_id": "vm_65",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_65 (staging) shows SLA latency risk. Avg CPU 45.7%, Avg memory 69.8%, Total cost $4.20, Latency 335.4 ms."
+  },
+  {
+    "vm_id": "vm_66",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_66 (dev) shows SLA latency risk. Avg CPU 42.2%, Avg memory 47.9%, Total cost $10.30, Latency 367.2 ms."
+  },
+  {
+    "vm_id": "vm_66",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_66 (prod) shows SLA latency risk. Avg CPU 41.8%, Avg memory 75.5%, Total cost $3.22, Latency 311.6 ms."
+  },
+  {
+    "vm_id": "vm_66",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_66 (qa) shows SLA latency risk. Avg CPU 56.6%, Avg memory 33.1%, Total cost $6.71, Latency 334.7 ms."
+  },
+  {
+    "vm_id": "vm_66",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_66 (staging) shows normal usage. Avg CPU 49.0%, Avg memory 45.8%, Total cost $8.13, Latency 252.5 ms."
+  },
+  {
+    "vm_id": "vm_67",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_67 (dev) shows SLA latency risk. Avg CPU 23.1%, Avg memory 64.8%, Total cost $11.74, Latency 453.9 ms."
+  },
+  {
+    "vm_id": "vm_67",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_67 (prod) shows SLA latency risk. Avg CPU 46.5%, Avg memory 65.5%, Total cost $5.61, Latency 487.4 ms."
+  },
+  {
+    "vm_id": "vm_67",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_67 (qa) shows SLA latency risk. Avg CPU 36.5%, Avg memory 37.1%, Total cost $11.58, Latency 372.0 ms."
+  },
+  {
+    "vm_id": "vm_67",
+    "environment": "staging",
+    "signals": [
+      "low memory usage",
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_67 (staging) shows low memory usage, SLA latency risk. Avg CPU 45.7%, Avg memory 25.9%, Total cost $3.71, Latency 653.2 ms."
+  },
+  {
+    "vm_id": "vm_68",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_68 (dev) shows SLA latency risk. Avg CPU 53.0%, Avg memory 42.1%, Total cost $13.94, Latency 478.0 ms."
+  },
+  {
+    "vm_id": "vm_68",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_68 (prod) shows SLA latency risk. Avg CPU 42.2%, Avg memory 79.1%, Total cost $1.00, Latency 351.9 ms."
+  },
+  {
+    "vm_id": "vm_68",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_68 (qa) shows SLA latency risk. Avg CPU 56.8%, Avg memory 48.5%, Total cost $13.84, Latency 550.6 ms."
+  },
+  {
+    "vm_id": "vm_68",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_68 (staging) shows SLA latency risk. Avg CPU 53.6%, Avg memory 42.8%, Total cost $4.73, Latency 391.7 ms."
+  },
+  {
+    "vm_id": "vm_69",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_69 (dev) shows SLA latency risk. Avg CPU 65.9%, Avg memory 51.5%, Total cost $12.68, Latency 324.4 ms."
+  },
+  {
+    "vm_id": "vm_69",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_69 (prod) shows normal usage. Avg CPU 73.8%, Avg memory 44.6%, Total cost $8.83, Latency 254.1 ms."
+  },
+  {
+    "vm_id": "vm_69",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_69 (qa) shows SLA latency risk. Avg CPU 32.9%, Avg memory 56.1%, Total cost $4.09, Latency 448.9 ms."
+  },
+  {
+    "vm_id": "vm_69",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_69 (staging) shows SLA latency risk. Avg CPU 72.1%, Avg memory 57.3%, Total cost $9.30, Latency 325.8 ms."
+  },
+  {
+    "vm_id": "vm_7",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_7 (dev) shows SLA latency risk. Avg CPU 30.7%, Avg memory 34.0%, Total cost $15.79, Latency 380.6 ms."
+  },
+  {
+    "vm_id": "vm_7",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_7 (prod) shows SLA latency risk. Avg CPU 33.5%, Avg memory 59.4%, Total cost $10.30, Latency 419.6 ms."
+  },
+  {
+    "vm_id": "vm_7",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_7 (qa) shows SLA latency risk. Avg CPU 45.8%, Avg memory 34.7%, Total cost $6.63, Latency 406.2 ms."
+  },
+  {
+    "vm_id": "vm_7",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_7 (staging) shows SLA latency risk. Avg CPU 53.1%, Avg memory 32.0%, Total cost $1.06, Latency 405.0 ms."
+  },
+  {
+    "vm_id": "vm_70",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_70 (dev) shows SLA latency risk. Avg CPU 48.4%, Avg memory 50.3%, Total cost $8.95, Latency 399.9 ms."
+  },
+  {
+    "vm_id": "vm_70",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_70 (prod) shows SLA latency risk. Avg CPU 27.8%, Avg memory 43.1%, Total cost $3.93, Latency 324.0 ms."
+  },
+  {
+    "vm_id": "vm_70",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_70 (qa) shows SLA latency risk. Avg CPU 57.3%, Avg memory 35.4%, Total cost $7.80, Latency 503.0 ms."
+  },
+  {
+    "vm_id": "vm_70",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_70 (staging) shows SLA latency risk. Avg CPU 51.5%, Avg memory 64.2%, Total cost $10.30, Latency 495.6 ms."
+  },
+  {
+    "vm_id": "vm_71",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_71 (dev) shows SLA latency risk. Avg CPU 48.4%, Avg memory 57.6%, Total cost $10.87, Latency 365.1 ms."
+  },
+  {
+    "vm_id": "vm_71",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_71 (prod) shows SLA latency risk. Avg CPU 48.7%, Avg memory 44.5%, Total cost $11.45, Latency 438.3 ms."
+  },
+  {
+    "vm_id": "vm_71",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_71 (qa) shows SLA latency risk. Avg CPU 44.2%, Avg memory 53.2%, Total cost $4.59, Latency 501.1 ms."
+  },
+  {
+    "vm_id": "vm_71",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_71 (staging) shows SLA latency risk. Avg CPU 52.2%, Avg memory 43.6%, Total cost $5.83, Latency 502.9 ms."
+  },
+  {
+    "vm_id": "vm_72",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_72 (dev) shows SLA latency risk. Avg CPU 55.2%, Avg memory 55.3%, Total cost $12.69, Latency 431.0 ms."
+  },
+  {
+    "vm_id": "vm_72",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_72 (prod) shows SLA latency risk. Avg CPU 45.6%, Avg memory 57.4%, Total cost $6.29, Latency 459.4 ms."
+  },
+  {
+    "vm_id": "vm_72",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_72 (qa) shows SLA latency risk. Avg CPU 37.4%, Avg memory 43.4%, Total cost $4.88, Latency 623.0 ms."
+  },
+  {
+    "vm_id": "vm_72",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_72 (staging) shows SLA latency risk. Avg CPU 48.3%, Avg memory 44.5%, Total cost $7.07, Latency 342.3 ms."
+  },
+  {
+    "vm_id": "vm_73",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_73 (dev) shows SLA latency risk. Avg CPU 58.1%, Avg memory 53.1%, Total cost $5.69, Latency 517.3 ms."
+  },
+  {
+    "vm_id": "vm_73",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_73 (prod) shows SLA latency risk. Avg CPU 37.5%, Avg memory 47.7%, Total cost $6.82, Latency 478.4 ms."
+  },
+  {
+    "vm_id": "vm_73",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_73 (qa) shows SLA latency risk. Avg CPU 58.7%, Avg memory 48.2%, Total cost $9.76, Latency 392.8 ms."
+  },
+  {
+    "vm_id": "vm_73",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_73 (staging) shows SLA latency risk. Avg CPU 58.7%, Avg memory 40.9%, Total cost $3.87, Latency 461.9 ms."
+  },
+  {
+    "vm_id": "vm_74",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_74 (dev) shows SLA latency risk. Avg CPU 47.6%, Avg memory 50.9%, Total cost $10.71, Latency 364.8 ms."
+  },
+  {
+    "vm_id": "vm_74",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_74 (prod) shows SLA latency risk. Avg CPU 30.3%, Avg memory 50.8%, Total cost $4.71, Latency 401.4 ms."
+  },
+  {
+    "vm_id": "vm_74",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_74 (qa) shows SLA latency risk. Avg CPU 58.7%, Avg memory 58.1%, Total cost $8.23, Latency 483.1 ms."
+  },
+  {
+    "vm_id": "vm_74",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_74 (staging) shows SLA latency risk. Avg CPU 37.7%, Avg memory 61.4%, Total cost $9.12, Latency 462.1 ms."
+  },
+  {
+    "vm_id": "vm_75",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_75 (dev) shows SLA latency risk. Avg CPU 53.7%, Avg memory 49.3%, Total cost $8.77, Latency 415.2 ms."
+  },
+  {
+    "vm_id": "vm_75",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_75 (prod) shows normal usage. Avg CPU 59.8%, Avg memory 47.7%, Total cost $6.81, Latency 267.7 ms."
+  },
+  {
+    "vm_id": "vm_75",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_75 (qa) shows SLA latency risk. Avg CPU 42.6%, Avg memory 61.6%, Total cost $4.11, Latency 328.3 ms."
+  },
+  {
+    "vm_id": "vm_75",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_75 (staging) shows SLA latency risk. Avg CPU 60.3%, Avg memory 49.0%, Total cost $7.91, Latency 351.3 ms."
+  },
+  {
+    "vm_id": "vm_76",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_76 (dev) shows SLA latency risk. Avg CPU 45.1%, Avg memory 52.4%, Total cost $11.81, Latency 383.1 ms."
+  },
+  {
+    "vm_id": "vm_76",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_76 (prod) shows SLA latency risk. Avg CPU 41.1%, Avg memory 53.5%, Total cost $5.97, Latency 412.4 ms."
+  },
+  {
+    "vm_id": "vm_76",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_76 (qa) shows SLA latency risk. Avg CPU 44.0%, Avg memory 60.1%, Total cost $8.77, Latency 489.1 ms."
+  },
+  {
+    "vm_id": "vm_76",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_76 (staging) shows SLA latency risk. Avg CPU 57.3%, Avg memory 56.4%, Total cost $4.50, Latency 400.9 ms."
+  },
+  {
+    "vm_id": "vm_77",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_77 (dev) shows SLA latency risk. Avg CPU 42.2%, Avg memory 66.1%, Total cost $10.65, Latency 381.8 ms."
+  },
+  {
+    "vm_id": "vm_77",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_77 (prod) shows SLA latency risk. Avg CPU 56.5%, Avg memory 56.6%, Total cost $11.08, Latency 486.5 ms."
+  },
+  {
+    "vm_id": "vm_77",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_77 (qa) shows SLA latency risk. Avg CPU 52.5%, Avg memory 44.2%, Total cost $6.10, Latency 505.5 ms."
+  },
+  {
+    "vm_id": "vm_77",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_77 (staging) shows SLA latency risk. Avg CPU 64.1%, Avg memory 51.2%, Total cost $4.05, Latency 493.7 ms."
+  },
+  {
+    "vm_id": "vm_78",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_78 (dev) shows SLA latency risk. Avg CPU 53.2%, Avg memory 45.1%, Total cost $10.59, Latency 360.8 ms."
+  },
+  {
+    "vm_id": "vm_78",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_78 (prod) shows SLA latency risk. Avg CPU 53.7%, Avg memory 59.5%, Total cost $6.32, Latency 364.4 ms."
+  },
+  {
+    "vm_id": "vm_78",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_78 (qa) shows SLA latency risk. Avg CPU 50.4%, Avg memory 69.0%, Total cost $2.77, Latency 453.9 ms."
+  },
+  {
+    "vm_id": "vm_78",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_78 (staging) shows SLA latency risk. Avg CPU 44.4%, Avg memory 33.2%, Total cost $9.29, Latency 541.9 ms."
+  },
+  {
+    "vm_id": "vm_79",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_79 (dev) shows SLA latency risk. Avg CPU 61.6%, Avg memory 49.4%, Total cost $15.26, Latency 456.6 ms."
+  },
+  {
+    "vm_id": "vm_79",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_79 (prod) shows SLA latency risk. Avg CPU 48.3%, Avg memory 57.8%, Total cost $7.76, Latency 418.8 ms."
+  },
+  {
+    "vm_id": "vm_79",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_79 (qa) shows SLA latency risk. Avg CPU 68.8%, Avg memory 54.9%, Total cost $6.06, Latency 427.4 ms."
+  },
+  {
+    "vm_id": "vm_79",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_79 (staging) shows SLA latency risk. Avg CPU 33.9%, Avg memory 59.6%, Total cost $5.61, Latency 616.8 ms."
+  },
+  {
+    "vm_id": "vm_8",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_8 (dev) shows SLA latency risk. Avg CPU 36.1%, Avg memory 50.6%, Total cost $9.26, Latency 402.5 ms."
+  },
+  {
+    "vm_id": "vm_8",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_8 (prod) shows SLA latency risk. Avg CPU 53.1%, Avg memory 44.6%, Total cost $8.52, Latency 328.6 ms."
+  },
+  {
+    "vm_id": "vm_8",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_8 (qa) shows normal usage. Avg CPU 50.7%, Avg memory 37.7%, Total cost $10.54, Latency 268.2 ms."
+  },
+  {
+    "vm_id": "vm_8",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_8 (staging) shows normal usage. Avg CPU 40.8%, Avg memory 60.4%, Total cost $9.08, Latency 252.1 ms."
+  },
+  {
+    "vm_id": "vm_80",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_80 (dev) shows SLA latency risk. Avg CPU 50.5%, Avg memory 52.9%, Total cost $6.74, Latency 435.5 ms."
+  },
+  {
+    "vm_id": "vm_80",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_80 (prod) shows SLA latency risk. Avg CPU 55.6%, Avg memory 43.9%, Total cost $7.37, Latency 559.8 ms."
+  },
+  {
+    "vm_id": "vm_80",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_80 (qa) shows SLA latency risk. Avg CPU 63.7%, Avg memory 38.2%, Total cost $6.65, Latency 431.5 ms."
+  },
+  {
+    "vm_id": "vm_80",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_80 (staging) shows SLA latency risk. Avg CPU 40.6%, Avg memory 55.3%, Total cost $5.58, Latency 495.3 ms."
+  },
+  {
+    "vm_id": "vm_81",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_81 (dev) shows SLA latency risk. Avg CPU 51.3%, Avg memory 44.6%, Total cost $8.04, Latency 497.4 ms."
+  },
+  {
+    "vm_id": "vm_81",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_81 (prod) shows SLA latency risk. Avg CPU 52.5%, Avg memory 44.1%, Total cost $8.42, Latency 352.2 ms."
+  },
+  {
+    "vm_id": "vm_81",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_81 (qa) shows SLA latency risk. Avg CPU 51.6%, Avg memory 50.1%, Total cost $3.29, Latency 362.7 ms."
+  },
+  {
+    "vm_id": "vm_81",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_81 (staging) shows SLA latency risk. Avg CPU 43.1%, Avg memory 54.4%, Total cost $6.51, Latency 360.4 ms."
+  },
+  {
+    "vm_id": "vm_82",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_82 (dev) shows SLA latency risk. Avg CPU 42.7%, Avg memory 46.5%, Total cost $10.47, Latency 364.0 ms."
+  },
+  {
+    "vm_id": "vm_82",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_82 (prod) shows SLA latency risk. Avg CPU 45.2%, Avg memory 58.2%, Total cost $6.32, Latency 360.7 ms."
+  },
+  {
+    "vm_id": "vm_82",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_82 (qa) shows normal usage. Avg CPU 57.4%, Avg memory 47.5%, Total cost $9.62, Latency 295.0 ms."
+  },
+  {
+    "vm_id": "vm_82",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_82 (staging) shows SLA latency risk. Avg CPU 61.0%, Avg memory 58.9%, Total cost $6.77, Latency 399.5 ms."
+  },
+  {
+    "vm_id": "vm_83",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_83 (dev) shows SLA latency risk. Avg CPU 49.6%, Avg memory 56.8%, Total cost $8.56, Latency 364.5 ms."
+  },
+  {
+    "vm_id": "vm_83",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_83 (prod) shows SLA latency risk. Avg CPU 62.5%, Avg memory 45.4%, Total cost $4.93, Latency 401.8 ms."
+  },
+  {
+    "vm_id": "vm_83",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_83 (qa) shows normal usage. Avg CPU 51.2%, Avg memory 45.0%, Total cost $8.68, Latency 277.3 ms."
+  },
+  {
+    "vm_id": "vm_83",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_83 (staging) shows SLA latency risk. Avg CPU 40.5%, Avg memory 58.0%, Total cost $10.40, Latency 388.8 ms."
+  },
+  {
+    "vm_id": "vm_84",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_84 (dev) shows SLA latency risk. Avg CPU 51.4%, Avg memory 43.1%, Total cost $10.76, Latency 481.1 ms."
+  },
+  {
+    "vm_id": "vm_84",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_84 (prod) shows normal usage. Avg CPU 68.8%, Avg memory 41.2%, Total cost $8.83, Latency 226.1 ms."
+  },
+  {
+    "vm_id": "vm_84",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_84 (qa) shows SLA latency risk. Avg CPU 58.2%, Avg memory 48.4%, Total cost $7.71, Latency 491.9 ms."
+  },
+  {
+    "vm_id": "vm_84",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_84 (staging) shows SLA latency risk. Avg CPU 80.0%, Avg memory 86.2%, Total cost $1.17, Latency 480.0 ms."
+  },
+  {
+    "vm_id": "vm_85",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_85 (dev) shows SLA latency risk. Avg CPU 64.1%, Avg memory 42.5%, Total cost $6.88, Latency 356.2 ms."
+  },
+  {
+    "vm_id": "vm_85",
+    "environment": "prod",
+    "signals": [
+      "low memory usage",
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_85 (prod) shows low memory usage, SLA latency risk. Avg CPU 65.8%, Avg memory 25.3%, Total cost $1.66, Latency 514.8 ms."
+  },
+  {
+    "vm_id": "vm_85",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_85 (qa) shows normal usage. Avg CPU 59.8%, Avg memory 43.7%, Total cost $9.39, Latency 246.0 ms."
+  },
+  {
+    "vm_id": "vm_85",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_85 (staging) shows SLA latency risk. Avg CPU 62.7%, Avg memory 62.0%, Total cost $7.01, Latency 443.2 ms."
+  },
+  {
+    "vm_id": "vm_86",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_86 (dev) shows SLA latency risk. Avg CPU 61.5%, Avg memory 43.3%, Total cost $15.49, Latency 398.0 ms."
+  },
+  {
+    "vm_id": "vm_86",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_86 (prod) shows SLA latency risk. Avg CPU 59.6%, Avg memory 57.9%, Total cost $6.95, Latency 396.5 ms."
+  },
+  {
+    "vm_id": "vm_86",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_86 (qa) shows SLA latency risk. Avg CPU 64.5%, Avg memory 52.3%, Total cost $7.60, Latency 407.4 ms."
+  },
+  {
+    "vm_id": "vm_86",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_86 (staging) shows SLA latency risk. Avg CPU 57.8%, Avg memory 67.6%, Total cost $5.43, Latency 363.0 ms."
+  },
+  {
+    "vm_id": "vm_87",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_87 (dev) shows SLA latency risk. Avg CPU 55.9%, Avg memory 37.8%, Total cost $4.67, Latency 436.7 ms."
+  },
+  {
+    "vm_id": "vm_87",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_87 (prod) shows SLA latency risk. Avg CPU 45.8%, Avg memory 55.0%, Total cost $4.95, Latency 400.4 ms."
+  },
+  {
+    "vm_id": "vm_87",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_87 (qa) shows SLA latency risk. Avg CPU 37.8%, Avg memory 53.1%, Total cost $9.34, Latency 522.4 ms."
+  },
+  {
+    "vm_id": "vm_87",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_87 (staging) shows SLA latency risk. Avg CPU 56.2%, Avg memory 65.5%, Total cost $5.17, Latency 359.9 ms."
+  },
+  {
+    "vm_id": "vm_88",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_88 (dev) shows SLA latency risk. Avg CPU 38.3%, Avg memory 50.8%, Total cost $7.07, Latency 309.5 ms."
+  },
+  {
+    "vm_id": "vm_88",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_88 (prod) shows SLA latency risk. Avg CPU 65.9%, Avg memory 51.0%, Total cost $4.43, Latency 354.3 ms."
+  },
+  {
+    "vm_id": "vm_88",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_88 (qa) shows normal usage. Avg CPU 41.7%, Avg memory 51.8%, Total cost $5.27, Latency 283.3 ms."
+  },
+  {
+    "vm_id": "vm_88",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_88 (staging) shows SLA latency risk. Avg CPU 42.8%, Avg memory 59.0%, Total cost $8.75, Latency 427.5 ms."
+  },
+  {
+    "vm_id": "vm_89",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_89 (dev) shows SLA latency risk. Avg CPU 38.2%, Avg memory 60.8%, Total cost $15.06, Latency 370.3 ms."
+  },
+  {
+    "vm_id": "vm_89",
+    "environment": "prod",
+    "signals": [
+      "low memory usage",
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_89 (prod) shows low memory usage, SLA latency risk. Avg CPU 61.0%, Avg memory 19.4%, Total cost $2.56, Latency 438.2 ms."
+  },
+  {
+    "vm_id": "vm_89",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_89 (qa) shows SLA latency risk. Avg CPU 57.3%, Avg memory 52.3%, Total cost $7.53, Latency 423.2 ms."
+  },
+  {
+    "vm_id": "vm_89",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_89 (staging) shows SLA latency risk. Avg CPU 20.3%, Avg memory 74.0%, Total cost $2.12, Latency 529.7 ms."
+  },
+  {
+    "vm_id": "vm_9",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_9 (dev) shows SLA latency risk. Avg CPU 62.6%, Avg memory 43.6%, Total cost $10.31, Latency 492.0 ms."
+  },
+  {
+    "vm_id": "vm_9",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_9 (prod) shows SLA latency risk. Avg CPU 38.4%, Avg memory 48.2%, Total cost $8.90, Latency 483.5 ms."
+  },
+  {
+    "vm_id": "vm_9",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_9 (qa) shows SLA latency risk. Avg CPU 57.5%, Avg memory 58.8%, Total cost $10.09, Latency 477.6 ms."
+  },
+  {
+    "vm_id": "vm_9",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_9 (staging) shows SLA latency risk. Avg CPU 70.5%, Avg memory 51.2%, Total cost $5.97, Latency 495.9 ms."
+  },
+  {
+    "vm_id": "vm_90",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_90 (dev) shows SLA latency risk. Avg CPU 39.3%, Avg memory 70.7%, Total cost $19.48, Latency 305.8 ms."
+  },
+  {
+    "vm_id": "vm_90",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_90 (prod) shows SLA latency risk. Avg CPU 56.1%, Avg memory 58.7%, Total cost $3.17, Latency 362.6 ms."
+  },
+  {
+    "vm_id": "vm_90",
+    "environment": "qa",
+    "signals": [],
+    "summary": "VM vm_90 (qa) shows normal usage. Avg CPU 41.5%, Avg memory 51.3%, Total cost $6.67, Latency 272.0 ms."
+  },
+  {
+    "vm_id": "vm_90",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_90 (staging) shows SLA latency risk. Avg CPU 41.0%, Avg memory 56.4%, Total cost $6.84, Latency 374.9 ms."
+  },
+  {
+    "vm_id": "vm_91",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_91 (dev) shows SLA latency risk. Avg CPU 51.1%, Avg memory 48.5%, Total cost $13.22, Latency 331.3 ms."
+  },
+  {
+    "vm_id": "vm_91",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_91 (prod) shows SLA latency risk. Avg CPU 57.9%, Avg memory 42.5%, Total cost $5.80, Latency 426.7 ms."
+  },
+  {
+    "vm_id": "vm_91",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_91 (qa) shows SLA latency risk. Avg CPU 46.4%, Avg memory 39.2%, Total cost $6.88, Latency 379.6 ms."
+  },
+  {
+    "vm_id": "vm_91",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_91 (staging) shows SLA latency risk. Avg CPU 57.7%, Avg memory 54.5%, Total cost $4.68, Latency 449.6 ms."
+  },
+  {
+    "vm_id": "vm_92",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_92 (dev) shows SLA latency risk. Avg CPU 54.8%, Avg memory 46.2%, Total cost $11.27, Latency 415.5 ms."
+  },
+  {
+    "vm_id": "vm_92",
+    "environment": "prod",
+    "signals": [],
+    "summary": "VM vm_92 (prod) shows normal usage. Avg CPU 55.9%, Avg memory 63.8%, Total cost $4.57, Latency 274.7 ms."
+  },
+  {
+    "vm_id": "vm_92",
+    "environment": "qa",
+    "signals": [
+      "low memory usage",
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_92 (qa) shows low memory usage, SLA latency risk. Avg CPU 58.2%, Avg memory 29.9%, Total cost $8.40, Latency 400.1 ms."
+  },
+  {
+    "vm_id": "vm_92",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_92 (staging) shows SLA latency risk. Avg CPU 47.4%, Avg memory 55.2%, Total cost $12.05, Latency 361.9 ms."
+  },
+  {
+    "vm_id": "vm_93",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_93 (dev) shows SLA latency risk. Avg CPU 44.1%, Avg memory 41.6%, Total cost $13.54, Latency 332.0 ms."
+  },
+  {
+    "vm_id": "vm_93",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_93 (prod) shows SLA latency risk. Avg CPU 54.4%, Avg memory 54.0%, Total cost $5.15, Latency 482.3 ms."
+  },
+  {
+    "vm_id": "vm_93",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_93 (qa) shows SLA latency risk. Avg CPU 49.8%, Avg memory 52.3%, Total cost $8.92, Latency 374.1 ms."
+  },
+  {
+    "vm_id": "vm_93",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_93 (staging) shows SLA latency risk. Avg CPU 68.9%, Avg memory 53.7%, Total cost $8.71, Latency 424.0 ms."
+  },
+  {
+    "vm_id": "vm_94",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_94 (dev) shows SLA latency risk. Avg CPU 52.5%, Avg memory 43.7%, Total cost $6.58, Latency 363.1 ms."
+  },
+  {
+    "vm_id": "vm_94",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_94 (prod) shows SLA latency risk. Avg CPU 62.9%, Avg memory 51.7%, Total cost $10.12, Latency 474.9 ms."
+  },
+  {
+    "vm_id": "vm_94",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_94 (qa) shows SLA latency risk. Avg CPU 39.7%, Avg memory 59.7%, Total cost $5.68, Latency 461.9 ms."
+  },
+  {
+    "vm_id": "vm_94",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_94 (staging) shows SLA latency risk. Avg CPU 51.2%, Avg memory 42.2%, Total cost $5.22, Latency 469.9 ms."
+  },
+  {
+    "vm_id": "vm_95",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_95 (dev) shows SLA latency risk. Avg CPU 62.1%, Avg memory 47.0%, Total cost $11.20, Latency 424.7 ms."
+  },
+  {
+    "vm_id": "vm_95",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_95 (prod) shows SLA latency risk. Avg CPU 36.6%, Avg memory 55.2%, Total cost $5.40, Latency 504.7 ms."
+  },
+  {
+    "vm_id": "vm_95",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_95 (qa) shows SLA latency risk. Avg CPU 47.2%, Avg memory 53.7%, Total cost $11.91, Latency 387.6 ms."
+  },
+  {
+    "vm_id": "vm_95",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_95 (staging) shows SLA latency risk. Avg CPU 28.8%, Avg memory 47.7%, Total cost $3.38, Latency 459.5 ms."
+  },
+  {
+    "vm_id": "vm_96",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_96 (dev) shows SLA latency risk. Avg CPU 39.4%, Avg memory 53.3%, Total cost $17.88, Latency 511.8 ms."
+  },
+  {
+    "vm_id": "vm_96",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_96 (prod) shows SLA latency risk. Avg CPU 52.6%, Avg memory 55.4%, Total cost $2.47, Latency 517.9 ms."
+  },
+  {
+    "vm_id": "vm_96",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_96 (qa) shows SLA latency risk. Avg CPU 60.5%, Avg memory 32.9%, Total cost $4.06, Latency 563.5 ms."
+  },
+  {
+    "vm_id": "vm_96",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_96 (staging) shows SLA latency risk. Avg CPU 39.8%, Avg memory 41.5%, Total cost $5.92, Latency 633.1 ms."
+  },
+  {
+    "vm_id": "vm_97",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_97 (dev) shows SLA latency risk. Avg CPU 30.2%, Avg memory 39.4%, Total cost $9.07, Latency 506.9 ms."
+  },
+  {
+    "vm_id": "vm_97",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_97 (prod) shows SLA latency risk. Avg CPU 46.9%, Avg memory 65.0%, Total cost $3.30, Latency 558.3 ms."
+  },
+  {
+    "vm_id": "vm_97",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_97 (qa) shows SLA latency risk. Avg CPU 43.8%, Avg memory 57.1%, Total cost $9.59, Latency 391.3 ms."
+  },
+  {
+    "vm_id": "vm_97",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_97 (staging) shows SLA latency risk. Avg CPU 37.4%, Avg memory 63.5%, Total cost $4.96, Latency 439.7 ms."
+  },
+  {
+    "vm_id": "vm_98",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_98 (dev) shows SLA latency risk. Avg CPU 42.9%, Avg memory 64.6%, Total cost $14.14, Latency 374.6 ms."
+  },
+  {
+    "vm_id": "vm_98",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_98 (prod) shows SLA latency risk. Avg CPU 39.8%, Avg memory 60.7%, Total cost $3.93, Latency 528.8 ms."
+  },
+  {
+    "vm_id": "vm_98",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_98 (qa) shows SLA latency risk. Avg CPU 52.0%, Avg memory 34.1%, Total cost $4.91, Latency 345.1 ms."
+  },
+  {
+    "vm_id": "vm_98",
+    "environment": "staging",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_98 (staging) shows SLA latency risk. Avg CPU 50.4%, Avg memory 49.7%, Total cost $2.88, Latency 411.4 ms."
+  },
+  {
+    "vm_id": "vm_99",
+    "environment": "dev",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_99 (dev) shows SLA latency risk. Avg CPU 49.3%, Avg memory 39.5%, Total cost $10.72, Latency 403.5 ms."
+  },
+  {
+    "vm_id": "vm_99",
+    "environment": "prod",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_99 (prod) shows SLA latency risk. Avg CPU 52.7%, Avg memory 44.4%, Total cost $9.11, Latency 509.9 ms."
+  },
+  {
+    "vm_id": "vm_99",
+    "environment": "qa",
+    "signals": [
+      "SLA latency risk"
+    ],
+    "summary": "VM vm_99 (qa) shows SLA latency risk. Avg CPU 47.5%, Avg memory 62.6%, Total cost $7.47, Latency 350.4 ms."
+  },
+  {
+    "vm_id": "vm_99",
+    "environment": "staging",
+    "signals": [],
+    "summary": "VM vm_99 (staging) shows normal usage. Avg CPU 69.7%, Avg memory 52.0%, Total cost $6.97, Latency 199.4 ms."
+  }
+]

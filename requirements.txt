@@ -1,0 +1,7 @@
+groq
+langchain
+langchain-groq
+crewai
+streamlit
+pandas
+fastapi
